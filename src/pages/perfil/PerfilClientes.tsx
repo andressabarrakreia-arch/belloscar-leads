@@ -6,8 +6,11 @@ import { useModuleTicker } from "../../context/ModuleTickerContext";
 import { currentMonthKey } from "../../lib/dates";
 import { dealsFromLines } from "../../lib/negociacoes/metrics";
 import { mesesDisponiveis, perfilDoMes, type Contagem, type ModeloContagem } from "../../lib/perfil/analytics";
+import type { AgendamentoItem } from "../../lib/scheduling/types";
 import { useNegociacoesStore } from "../../hooks/useNegociacoesStore";
 import { useSchedulingStore } from "../../hooks/useSchedulingStore";
+
+const SEM_ITENS: AgendamentoItem[] = [];
 
 function mesLabel(ym: string): string {
   const [year, month] = ym.split("-").map(Number);
@@ -76,7 +79,7 @@ export function PerfilClientes() {
     () => (negociacoes.dataset ? dealsFromLines(negociacoes.dataset.lines) : []),
     [negociacoes.dataset]
   );
-  const itens = agendamentos.dataset?.items ?? [];
+  const itens = agendamentos.dataset?.items ?? SEM_ITENS;
   const meses = useMemo(() => mesesDisponiveis(deals, itens), [deals, itens]);
   const perfil = useMemo(() => perfilDoMes(deals, itens, month), [deals, itens, month]);
   const modelos = useMemo(
