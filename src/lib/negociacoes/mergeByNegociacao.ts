@@ -1,3 +1,4 @@
+import { STATUS_CANCELADA, isCancelado } from "./normalize";
 import type {
   AvaliacaoConvRow,
   NegociacaoLine,
@@ -24,8 +25,10 @@ export function normalizeNegociacoesDataset(dataset: NegociacoesDataset): Negoci
 }
 
 /**
- * Merge acumulativo: substitui todas as linhas do mesmo nº de Negociação
- * pelas do arquivo novo (arquivo mais recente vence o grupo).
+ * A planilha de negociações cobre o mês inteiro.
+ * O nº que já existia nesse mês e não vem no arquivo novo fica Cancelada
+ * e sai dos totais. Outros meses permanecem como estavam.
+ * O nº que se repete é substituído pelo arquivo novo.
  */
 export function mergeByNegociacao(
   existing: NegociacaoLine[],
@@ -64,6 +67,24 @@ export function mergeByNegociacao(
       kept += 1;
     }
     byId.set(id, group);
+  }
+
+  const monthsInFile = new Set(incoming.map((line) => line.monthKey).filter(Boolean));
+  if (monthsInFile.size > 0) {
+    for (const [id, group] of byId) {
+      if (batchById.has(id)) continue;
+      if (!group.some((line) => monthsInFile.has(line.monthKey))) continue;
+      if (group.every((line) => isCancelado(line.status))) continue;
+      byId.set(
+        id,
+        group.map((line) =>
+          monthsInFile.has(line.monthKey) ? { ...line, status: STATUS_CANCELADA } : line
+        )
+      );
+      if (notes.length < 25) {
+        notes.push(`Negociação ${id}: ausente na planilha do mês, marcada como cancelada`);
+      }
+    }
   }
 
   return { lines: [...byId.values()].flat(), kept, replaced, removed, notes };

@@ -296,7 +296,8 @@ export function IndiceGestao() {
             insucessos atualizam Campanhas e Agendamentos. LEADS POR CAMPANHA alimenta só a aba
             Leads por formulário. Negociações e avaliações atualizam a loja.
             O que repetir entra pelo ID, ou pelo número da negociação, e o arquivo novo fica no lugar
-            do antigo.
+            do antigo. A planilha de negociações vale pelo mês inteiro: o número que já estava nesse
+            mês e não vem no arquivo novo fica Cancelada e sai dos totais.
           </p>
           <div className="dropzone">
             <input

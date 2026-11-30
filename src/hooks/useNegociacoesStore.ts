@@ -39,6 +39,10 @@ export function useNegociacoesAnalytics(
     if (!dataset) return null;
     const allDeals = dealsFromLines(dataset.lines);
     const filtered = filterDeals(allDeals, filters);
+    const lancamentoDeals = filterDeals(
+      dealsFromLines(dataset.lines, { includeCanceladas: true }),
+      filters
+    );
     const vendedores = buildVendedorRows(filtered);
     const avaliacoes = filterAvaliacoes(dataset.avaliacoes || [], filters);
     return {
@@ -51,7 +55,7 @@ export function useNegociacoesAnalytics(
       rankings: buildUnifiedRankings(vendedores),
       periodSeries: buildPeriodSeries(filtered),
       statusRows: statusBreakdown(filtered),
-      lancamentos: buildLancamentoRows(filtered),
+      lancamentos: buildLancamentoRows(lancamentoDeals),
     };
   }, [dataset, filters]);
 }

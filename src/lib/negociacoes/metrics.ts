@@ -11,8 +11,11 @@ import type {
   VendedorNegociacaoRow,
 } from "./types";
 
-export function dealsFromLines(lines: NegociacaoLine[]): NegociacaoDeal[] {
-  return linesToDeals(lines);
+export function dealsFromLines(
+  lines: NegociacaoLine[],
+  options?: { includeCanceladas?: boolean }
+): NegociacaoDeal[] {
+  return linesToDeals(lines, options);
 }
 
 export function filterDeals(

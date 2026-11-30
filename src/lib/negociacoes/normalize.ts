@@ -16,10 +16,12 @@ export function isCompraDeConsignado(tipoRaw: string): boolean {
   return key.includes("compra") && key.includes("consignado");
 }
 
-/** Cancelado não conta em KPIs (pode existir na planilha). */
+/** Cancelado ou Cancelada não conta nos totais (pode existir na planilha). */
 export function isCancelado(status: string): boolean {
-  return normalizeKey(status).includes("cancelado");
+  return normalizeKey(status).includes("cancelad");
 }
+
+export const STATUS_CANCELADA = "Cancelada";
 
 export function normalizeTipoNegociacao(tipoRaw: string): TipoNegociacao {
   const key = normalizeKey(tipoRaw);

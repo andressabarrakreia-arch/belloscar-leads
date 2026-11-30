@@ -20,7 +20,7 @@ export function NegociacoesLancamentos() {
       <h2>
         Lançamentos
         <InfoTip>
-          Uma linha por negócio. Troca aparece consolidada (placa entrada + placa saída).
+          Uma linha por negócio, inclusive as canceladas. Elas ficam visíveis aqui e não entram no total da Visão Geral. Troca aparece consolidada (placa entrada + placa saída).
         </InfoTip>
       </h2>
       <InteractiveTable

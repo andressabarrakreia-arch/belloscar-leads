@@ -81,7 +81,7 @@ export function NegociacoesOverview() {
         <h2>
           Resumo da loja
           <InfoTip>
-            Total = negócios contáveis (sem Cancelado · sem Compra de Consignado). Troca com 2
+            Total = negócios contáveis (sem Cancelada · sem Compra de Consignado). Troca com 2
             linhas conta como 1; Venda/Compra multi-linha contam por linha. Showroom e Atacado
             vêm do Tipo Venda (um negócio “Showroom e Atacado” entra nos dois).
           </InfoTip>

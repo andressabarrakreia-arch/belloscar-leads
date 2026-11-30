@@ -65,13 +65,17 @@ function dealFromLines(
 }
 
 /**
- * Converte linhas → negócios contáveis.
- * - Exclui Cancelado
+ * Converte linhas → negócios.
+ * - Por padrão exclui Cancelado/Cancelada (não entram nos totais).
+ * - `includeCanceladas` mantém essas linhas, para a lista de lançamentos.
  * - Troca: 1 negócio por nº de negociação
  * - Demais tipos: 1 negócio por linha
  */
-export function linesToDeals(lines: NegociacaoLine[]): NegociacaoDeal[] {
-  const eligible = lines.filter((l) => !isCancelado(l.status));
+export function linesToDeals(
+  lines: NegociacaoLine[],
+  options?: { includeCanceladas?: boolean }
+): NegociacaoDeal[] {
+  const eligible = options?.includeCanceladas ? lines : lines.filter((l) => !isCancelado(l.status));
   const byId = new Map<string, NegociacaoLine[]>();
   for (const line of eligible) {
     const list = byId.get(line.negociacaoId) || [];
