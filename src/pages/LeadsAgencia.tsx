@@ -30,6 +30,7 @@ type LeadRow = {
   celular: string;
   veiculoInteresse: string;
   sucesso: boolean;
+  motivoInsucesso: string;
 };
 
 function formatIso(iso: string | null | undefined): string {
@@ -56,10 +57,12 @@ function ehSucesso(status: string, dataSucesso: string | null): boolean {
 function buildRows(
   campanhas: CampanhaRecord[],
   leads: LeadAtendimentoItem[],
-  realizados: RealizadoItem[]
+  realizados: RealizadoItem[],
+  agenda: { id: string; motivoInsucesso: string | null }[]
 ): LeadRow[] {
   const leadById = new Map(leads.map((lead) => [lead.id, lead]));
   const realById = new Map(realizados.map((row) => [row.id, row]));
+  const motivoById = new Map(agenda.map((item) => [item.id, item.motivoInsucesso?.trim() || ""]));
   return campanhas.map((row) => {
     const lead = leadById.get(row.id);
     const real = realById.get(row.id);
@@ -76,6 +79,7 @@ function buildRows(
       celular: real?.celular?.trim() || "—",
       veiculoInteresse: lead?.veiculoInteresse?.trim() || real?.veiculoInteresse?.trim() || "—",
       sucesso: ehSucesso(lead?.status || "", row.dataSucesso),
+      motivoInsucesso: motivoById.get(row.id) || "—",
     };
   });
 }
@@ -108,7 +112,13 @@ export function LeadsAgencia() {
   }, []);
 
   const tableRows = useMemo(
-    () => buildRows(rows, dataset?.leadsAtendimentos || [], dataset?.realizados || []),
+    () =>
+      buildRows(
+        rows,
+        dataset?.leadsAtendimentos || [],
+        dataset?.realizados || [],
+        dataset?.items || []
+      ),
     [rows, dataset]
   );
 
@@ -260,6 +270,11 @@ export function LeadsAgencia() {
             onChange={(event) => edit(row.id, "campanha", event.target.value)}
           />
         ),
+      },
+      {
+        key: "motivoInsucesso",
+        label: "Motivo do insucesso",
+        sortValue: (row) => row.motivoInsucesso,
       },
       { key: "origem", label: "Origem", sortValue: (row) => row.origem },
       { key: "tipoProposta", label: "Tipo da proposta", sortValue: (row) => row.tipoProposta },
