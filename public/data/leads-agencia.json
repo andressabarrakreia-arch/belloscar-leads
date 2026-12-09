@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T18:52:52.908Z",
+  "updatedAt": "2026-12-09T18:58:02.187Z",
   "byId": {
+    "10378274": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10379467": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10379477": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10381243": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10381714": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10384310": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10384399": {
       "agencia": "NEXHOR",
       "campanha": "VENDA SEU CARRO"
