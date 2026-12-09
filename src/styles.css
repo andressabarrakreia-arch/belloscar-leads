@@ -1670,6 +1670,83 @@ th {
   padding: 6px 8px;
 }
 
+.shell-root:has(.leads-agencia) .shell-content {
+  max-width: none;
+}
+
+.leads-agencia .filters {
+  overflow: visible;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.leads-agencia .filters input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.table-scroll--agencia {
+  --col-id: 6.4rem;
+  --col-fill: 11rem;
+  max-height: calc(100vh - 280px);
+  overflow: auto;
+  border: 1px solid var(--border);
+}
+
+.table-scroll--agencia table {
+  width: max-content;
+  min-width: 100%;
+}
+
+.table-scroll--agencia th,
+.table-scroll--agencia td {
+  text-align: left;
+  vertical-align: top;
+  max-width: 14rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  background: var(--card);
+}
+
+.table-scroll--agencia thead th {
+  background: #f3f4f6;
+}
+
+.table-scroll--agencia th:nth-child(1),
+.table-scroll--agencia td:nth-child(1) {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  width: var(--col-id);
+  min-width: var(--col-id);
+  max-width: var(--col-id);
+}
+
+.table-scroll--agencia thead th:nth-child(1) {
+  z-index: 4;
+}
+
+.table-scroll--agencia th:nth-child(7),
+.table-scroll--agencia td:nth-child(7),
+.table-scroll--agencia th:nth-child(8),
+.table-scroll--agencia td:nth-child(8) {
+  min-width: var(--col-fill);
+}
+
+.card .table-scroll--agencia input.agencia-input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.th-sort-arrow {
+  opacity: 0.4;
+  font-size: 0.8em;
+}
+
+.th-sort-arrow.is-on {
+  opacity: 1;
+}
+
 .th-sort {
   display: inline-flex;
   align-items: center;
@@ -3872,6 +3949,15 @@ html[data-theme="dark"] .loja-kpi__subtipos {
 html[data-theme="dark"] th {
   background: #212023;
   color: #f2f2f3;
+}
+
+html[data-theme="dark"] .table-scroll--agencia td {
+  background: #131217;
+}
+
+html[data-theme="dark"] .table-scroll--agencia thead th,
+html[data-theme="dark"] .table-scroll--agencia thead th:nth-child(-n + 3) {
+  background: #212023;
 }
 
 html[data-theme="dark"] .rank-table thead th {

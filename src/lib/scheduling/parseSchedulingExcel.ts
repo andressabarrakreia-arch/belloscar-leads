@@ -350,7 +350,11 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
         ""
       );
       item.teveVisita = isVisitFlag(visitaRaw, statusForVisit);
-      parsed.push({ ...item, kind });
+      parsed.push({
+        ...item,
+        kind,
+        statusTexto: String(cell(row, headers.status) ?? "").trim(),
+      });
       continue;
     }
 
@@ -397,6 +401,7 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
         sdr,
         teveVisita,
         status: normalizeStatus(cell(row, headers.status)),
+        statusTexto: String(cell(row, headers.status) ?? "").trim(),
         origem: String(cell(row, headers.origem) ?? "").trim() || undefined,
         tipoProposta: normalizeTipoProposta(cell(row, headers.tipoProposta)),
         cliente: String(cell(row, headers.cliente) ?? "").trim() || undefined,

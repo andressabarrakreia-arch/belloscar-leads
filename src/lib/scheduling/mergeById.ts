@@ -13,6 +13,26 @@ import type { ParsedSchedulingRow, SheetKind } from "./parseSchedulingExcel";
 
 export type { SheetKind };
 
+/** O texto da coluna Status da planilha recém-enviada passa a valer no lead. */
+function atualizarStatusDosLeads(
+  leads: LeadAtendimentoItem[],
+  incoming: ParsedSchedulingRow[],
+  fallback?: string
+): LeadAtendimentoItem[] {
+  const statusById = new Map<string, string>();
+  for (const row of incoming) {
+    if (!row.id) continue;
+    const status = row.statusTexto?.trim() || fallback || "";
+    if (status) statusById.set(row.id, status);
+  }
+  if (!statusById.size) return leads;
+  return leads.map((lead) => {
+    const status = statusById.get(lead.id);
+    if (!status || status === lead.status) return lead;
+    return { ...lead, status };
+  });
+}
+
 function mergeLeadsAtendimentos(
   current: LeadAtendimentoItem[],
   incoming: ParsedSchedulingRow[]
@@ -634,7 +654,7 @@ export function applySchedulingImport(
         updatedAt: at,
         imports: base.imports,
         items,
-        leadsAtendimentos: base.leadsAtendimentos,
+        leadsAtendimentos: atualizarStatusDosLeads(base.leadsAtendimentos || [], unique),
         realizados,
         sucessosEventos: base.sucessosEventos,
         leadsCampanha: base.leadsCampanha,
@@ -648,6 +668,11 @@ export function applySchedulingImport(
     const before = (base.sucessosEventos || []).length;
     const sucessosEventos = mergeSucessosEventos(base.sucessosEventos || [], unique);
     const sucessoIds = new Set(unique.map((row) => row.id));
+    const leadsAtendimentos = atualizarStatusDosLeads(
+      base.leadsAtendimentos || [],
+      unique,
+      "Sucesso"
+    );
     const items = base.items.map((item) =>
       sucessoIds.has(item.id) ? { ...item, status: "Sucesso" as const, motivoInsucesso: null } : item
     );
@@ -672,7 +697,7 @@ export function applySchedulingImport(
         updatedAt: at,
         imports: base.imports,
         items,
-        leadsAtendimentos: base.leadsAtendimentos,
+        leadsAtendimentos,
         realizados: base.realizados,
         sucessosEventos,
         leadsCampanha: base.leadsCampanha,
@@ -702,10 +727,16 @@ export function applySchedulingImport(
     }
   }
 
-  const leadsAtendimentos =
+  const leadsMesclados =
     kind === "leads"
       ? mergeLeadsAtendimentos(base.leadsAtendimentos || [], incoming)
       : base.leadsAtendimentos || [];
+  const leadsAtendimentos =
+    kind === "agendamentos"
+      ? atualizarStatusDosLeads(leadsMesclados, incoming)
+      : kind === "insucessos"
+        ? atualizarStatusDosLeads(leadsMesclados, incoming, "Insucesso")
+        : leadsMesclados;
 
   const fromLeads =
     kind === "leads"

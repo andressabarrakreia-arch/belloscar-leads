@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { ClearFiltersButton, filterActiveClass } from "../components/ClearFiltersButton";
 import { InteractiveTable, type TableColumn } from "../components/InteractiveTable";
 import { InfoTip } from "../components/InfoTip";
 import { useCampanhas } from "../hooks/useCampanhas";
@@ -38,6 +39,8 @@ function simNao(value: boolean) {
   return <span className={value ? "positive" : "zero"}>{value ? "Sim" : "Não"}</span>;
 }
 
+const AGENCIAS = ["A&G", "NEXHOR"] as const;
+
 function buildRows(
   campanhas: CampanhaRecord[],
   leads: LeadAtendimentoItem[],
@@ -68,7 +71,10 @@ export function LeadsAgencia() {
   const { dataset, rows, loading, error: loadError } = useCampanhas();
   const [draft, setDraft] = useState<Record<string, AgenciaNota>>({});
   const [notesReady, setNotesReady] = useState(false);
-  const [query, setQuery] = useState("");
+  const [from, setFrom] = useState("");
+  const [to, setTo] = useState("");
+  const [agenciaFiltro, setAgenciaFiltro] = useState("");
+  const [campanhaFiltro, setCampanhaFiltro] = useState("");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -92,28 +98,28 @@ export function LeadsAgencia() {
     [rows, dataset]
   );
 
+  const campanhasOpcoes = useMemo(() => {
+    const nomes = new Set<string>();
+    for (const nota of Object.values(draft)) {
+      const nome = nota.campanha.trim();
+      if (nome) nomes.add(nome);
+    }
+    return [...nomes].sort((a, b) => a.localeCompare(b, "pt-BR"));
+  }, [draft]);
+
   const visible = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return tableRows;
+    const campanha = campanhaFiltro.trim().toLowerCase();
     return tableRows.filter((row) => {
+      if (from && (!row.criadoEm || row.criadoEm < from)) return false;
+      if (to && (!row.criadoEm || row.criadoEm > to)) return false;
       const nota = draft[row.id];
-      const hay = [
-        row.id,
-        row.responsavel,
-        row.status,
-        row.origem,
-        row.tipoProposta,
-        row.cliente,
-        row.celular,
-        row.veiculoInteresse,
-        nota?.agencia,
-        nota?.campanha,
-      ]
-        .join(" ")
-        .toLowerCase();
-      return hay.includes(q);
+      if (agenciaFiltro && (nota?.agencia || "") !== agenciaFiltro) return false;
+      if (campanha && !(nota?.campanha || "").toLowerCase().includes(campanha)) return false;
+      return true;
     });
-  }, [tableRows, query, draft]);
+  }, [tableRows, draft, from, to, agenciaFiltro, campanhaFiltro]);
+
+  const filtrosAtivos = Boolean(from || to || agenciaFiltro || campanhaFiltro);
 
   function edit(id: string, field: keyof AgenciaNota, value: string) {
     setDraft((current) => ({
@@ -176,30 +182,33 @@ export function LeadsAgencia() {
         sortValue: (row) => row.dataVisita || "",
         render: (row) => formatIso(row.dataVisita),
       },
-      { key: "origem", label: "Origem", sortValue: (row) => row.origem },
-      { key: "tipoProposta", label: "Tipo da proposta", sortValue: (row) => row.tipoProposta },
-      { key: "cliente", label: "Cliente", sortValue: (row) => row.cliente },
-      { key: "celular", label: "Celular", sortValue: (row) => row.celular },
-      {
-        key: "veiculoInteresse",
-        label: "Veículo interesse",
-        sortValue: (row) => row.veiculoInteresse,
-      },
       {
         key: "agencia",
         label: "Agência",
         sortValue: (row) => draft[row.id]?.agencia || "",
-        render: (row) => (
-          <input
-            className="agencia-input"
-            aria-label={`Agência do ID ${row.id}`}
-            value={draft[row.id]?.agencia || ""}
-            disabled={!notesReady || busy}
-            onClick={(event) => event.stopPropagation()}
-            onMouseDown={(event) => event.stopPropagation()}
-            onChange={(event) => edit(row.id, "agencia", event.target.value)}
-          />
-        ),
+        render: (row) => {
+          const atual = draft[row.id]?.agencia || "";
+          const extra = atual && !AGENCIAS.includes(atual as (typeof AGENCIAS)[number]);
+          return (
+            <select
+              className="agencia-input"
+              aria-label={`Agência do ID ${row.id}`}
+              value={atual}
+              disabled={!notesReady || busy}
+              onClick={(event) => event.stopPropagation()}
+              onMouseDown={(event) => event.stopPropagation()}
+              onChange={(event) => edit(row.id, "agencia", event.target.value)}
+            >
+              <option value="">—</option>
+              {extra ? <option value={atual}>{atual}</option> : null}
+              {AGENCIAS.map((nome) => (
+                <option key={nome} value={nome}>
+                  {nome}
+                </option>
+              ))}
+            </select>
+          );
+        },
       },
       {
         key: "campanha",
@@ -217,6 +226,15 @@ export function LeadsAgencia() {
           />
         ),
       },
+      { key: "origem", label: "Origem", sortValue: (row) => row.origem },
+      { key: "tipoProposta", label: "Tipo da proposta", sortValue: (row) => row.tipoProposta },
+      { key: "cliente", label: "Cliente", sortValue: (row) => row.cliente },
+      { key: "celular", label: "Celular", sortValue: (row) => row.celular },
+      {
+        key: "veiculoInteresse",
+        label: "Veículo interesse",
+        sortValue: (row) => row.veiculoInteresse,
+      },
     ],
     [draft, notesReady, busy]
   );
@@ -225,16 +243,15 @@ export function LeadsAgencia() {
   if (loadError) return <p className="error">{loadError}</p>;
 
   return (
-    <>
+    <div className="leads-agencia">
       <div className="card">
         <div className="agencia-toolbar">
           <h2>
             Leads por agência
             <InfoTip>
               Entram os atendimentos cuja origem no LEADS GERAL é <strong>Facebook Ads</strong> ou{" "}
-              <strong>Instagram Ads</strong>. Agência e Campanha são publicadas com o token da Gestão
-              e passam a valer para quem abrir o site. Veículo interesse vem da coluna{" "}
-              <strong>veiculo interesse</strong> na próxima importação do LEADS GERAL.
+              <strong>Instagram Ads</strong>. Agência e Campanha são publicadas com o token da Gestão.
+              O status acompanha a coluna Status da planilha mais recente enviada na Gestão.
             </InfoTip>
           </h2>
           <button className="btn" type="button" onClick={salvar} disabled={busy || !notesReady}>
@@ -250,14 +267,63 @@ export function LeadsAgencia() {
         {notice ? <p className="muted">{notice}</p> : null}
         <div className="filters" style={{ marginTop: 12 }}>
           <label>
-            Buscar
+            Criado de
             <input
-              type="search"
-              value={query}
-              placeholder="ID, cliente, celular, agência, campanha"
-              onChange={(event) => setQuery(event.target.value)}
+              type="date"
+              className={filterActiveClass(Boolean(from))}
+              value={from}
+              onChange={(event) => setFrom(event.target.value)}
             />
           </label>
+          <label>
+            Criado até
+            <input
+              type="date"
+              className={filterActiveClass(Boolean(to))}
+              value={to}
+              onChange={(event) => setTo(event.target.value)}
+            />
+          </label>
+          <label>
+            Agência
+            <select
+              className={filterActiveClass(Boolean(agenciaFiltro))}
+              value={agenciaFiltro}
+              onChange={(event) => setAgenciaFiltro(event.target.value)}
+            >
+              <option value="">Todas</option>
+              {AGENCIAS.map((nome) => (
+                <option key={nome} value={nome}>
+                  {nome}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Campanha
+            <input
+              className={filterActiveClass(Boolean(campanhaFiltro))}
+              list="campanhas-agencia"
+              value={campanhaFiltro}
+              placeholder="Todas"
+              onChange={(event) => setCampanhaFiltro(event.target.value)}
+            />
+            <datalist id="campanhas-agencia">
+              {campanhasOpcoes.map((nome) => (
+                <option key={nome} value={nome} />
+              ))}
+            </datalist>
+          </label>
+          {filtrosAtivos ? (
+            <ClearFiltersButton
+              onClick={() => {
+                setFrom("");
+                setTo("");
+                setAgenciaFiltro("");
+                setCampanhaFiltro("");
+              }}
+            />
+          ) : null}
         </div>
       </div>
 
@@ -268,8 +334,9 @@ export function LeadsAgencia() {
           rowKey={(row) => row.id}
           defaultSortKey="criadoEm"
           defaultDirection="desc"
+          frameClassName="table-scroll--agencia"
         />
       </div>
-    </>
+    </div>
   );
 }

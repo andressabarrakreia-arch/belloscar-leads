@@ -16,6 +16,8 @@ type Props<T> = {
   defaultSortKey?: string;
   /** Direção inicial (padrão: asc). */
   defaultDirection?: "asc" | "desc";
+  /** Classe extra no quadro com rolagem. */
+  frameClassName?: string;
 };
 
 export function InteractiveTable<T>({
@@ -24,6 +26,7 @@ export function InteractiveTable<T>({
   rowKey,
   defaultSortKey,
   defaultDirection = "asc",
+  frameClassName,
 }: Props<T>) {
   const [sortKey, setSortKey] = useState(defaultSortKey ?? columns[0]?.key ?? "");
   const [direction, setDirection] = useState<"asc" | "desc">(defaultDirection);
@@ -52,7 +55,7 @@ export function InteractiveTable<T>({
   }
 
   return (
-    <div className="table-scroll table-interactive">
+    <div className={["table-scroll", "table-interactive", frameClassName].filter(Boolean).join(" ")}>
       <table>
         <thead>
           <tr>
@@ -66,7 +69,9 @@ export function InteractiveTable<T>({
                 >
                   <button type="button" className="th-sort" onClick={() => onSort(column.key)}>
                     {column.label}
-                    <span aria-hidden="true">{on ? (direction === "asc" ? " ↑" : " ↓") : ""}</span>
+                    <span className={on ? "th-sort-arrow is-on" : "th-sort-arrow"} aria-hidden="true">
+                      {on ? (direction === "asc" ? "↑" : "↓") : "↕"}
+                    </span>
                   </button>
                 </th>
               );
