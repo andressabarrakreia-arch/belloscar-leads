@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-09T19:30:44.347Z",
+  "updatedAt": "2026-12-09T19:47:07.999Z",
   "byId": {
+    "10357891": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10357973": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10360231": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10360642": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10360750": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10361137": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10361934": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10361981": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10362300": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10362382": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10362458": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10362682": {
+      "agencia": "A&G",
+      "campanha": "T-CROSS PRETA"
+    },
+    "10362830": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10364304": {
+      "agencia": "A&G",
+      "campanha": "TRACKER PRETA"
+    },
+    "10364614": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10365720": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10365774": {
+      "agencia": "NEXHOR",
+      "campanha": "RENEGADE PRATA"
+    },
+    "10365823": {
+      "agencia": "A&G",
+      "campanha": "T-CROSS PRETA"
+    },
     "10366479": {
       "agencia": "NEXHOR",
       "campanha": "VENDA SEU CARRO"
