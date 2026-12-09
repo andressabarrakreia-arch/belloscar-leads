@@ -6,6 +6,7 @@ import { Attendants } from "./pages/Attendants";
 import { Compare } from "./pages/Compare";
 import { Dashboard } from "./pages/Dashboard";
 import { FormLeads } from "./pages/FormLeads";
+import { LeadsAgencia } from "./pages/LeadsAgencia";
 import { SchedulingDetalhe } from "./pages/agendamentos/SchedulingDetalhe";
 import { SchedulingInsucessos } from "./pages/agendamentos/SchedulingInsucessos";
 import { SchedulingOverview } from "./pages/agendamentos/SchedulingOverview";
@@ -68,6 +69,7 @@ export default function App() {
             <Route path="atendentes" element={<Attendants />} />
             <Route path="comparar" element={<Compare />} />
             <Route path="formularios" element={<FormLeads />} />
+            <Route path="leads-agencia" element={<LeadsAgencia />} />
             <Route path="admin" element={<Navigate to="/indice/gestao" replace />} />
           </Route>
 

@@ -24,6 +24,8 @@ export type ParsedSchedulingRow = Partial<AgendamentoItem> & {
   dataFinalizado?: string;
   /** Texto original da coluna Status, antes de normalizar. */
   statusTexto?: string;
+  /** Coluna "veiculo interesse". */
+  veiculoInteresse?: string;
 };
 
 const AGENDAMENTOS_ALIASES: Record<string, string> = {
@@ -118,6 +120,7 @@ function resolveHeaderAlias(
   if (norm.startsWith("responsa") || norm.includes("responsavel")) return "sdr";
   // Não mapear "atendido em" como SDR
   if (norm === "atendido por" || norm.startsWith("atendido por")) return "sdr";
+  if (norm.includes("veiculo") && norm.includes("interesse")) return "veiculoInteresse";
   return undefined;
 }
 
@@ -398,6 +401,7 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
         tipoProposta: normalizeTipoProposta(cell(row, headers.tipoProposta)),
         cliente: String(cell(row, headers.cliente) ?? "").trim() || undefined,
         celular: String(cell(row, headers.celular) ?? "").trim() || undefined,
+        veiculoInteresse: String(cell(row, headers.veiculoInteresse) ?? "").trim() || undefined,
       });
       continue;
     }
@@ -449,6 +453,7 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
       cliente: String(cell(row, headers.cliente) ?? "").trim() || undefined,
       celular: String(cell(row, headers.celular) ?? "").trim() || undefined,
       email: String(cell(row, headers.email) ?? "").trim() || undefined,
+      veiculoInteresse: String(cell(row, headers.veiculoInteresse) ?? "").trim() || undefined,
     });
   }
 

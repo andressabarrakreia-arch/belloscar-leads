@@ -42,6 +42,7 @@ function mergeLeadsAtendimentos(
       origem,
       tipoProposta,
       status: row.statusTexto?.trim() || prev?.status,
+      veiculoInteresse: row.veiculoInteresse?.trim() || prev?.veiculoInteresse || undefined,
     });
   }
   return [...map.values()];
@@ -100,6 +101,7 @@ function atendimentosFromLeads(
         tipoProposta,
         cliente: row.cliente?.trim() || prev.cliente || "",
         celular: row.celular?.trim() || prev.celular || "",
+        veiculoInteresse: row.veiculoInteresse?.trim() || prev.veiculoInteresse || undefined,
       });
       continue;
     }
@@ -117,6 +119,7 @@ function atendimentosFromLeads(
       tipoProposta,
       cliente: row.cliente?.trim() || "",
       celular: row.celular?.trim() || "",
+      veiculoInteresse: row.veiculoInteresse?.trim() || undefined,
     });
     added += 1;
     if (teveVisita && dataVisita) visitsUpdated += 1;
@@ -161,6 +164,7 @@ function mergeRealizados(
       tipoProposta,
       cliente: row.cliente?.trim() || prev?.cliente || "",
       celular: row.celular?.trim() || prev?.celular || "",
+      veiculoInteresse: row.veiculoInteresse?.trim() || prev?.veiculoInteresse || undefined,
     });
   }
   return [...map.values()];

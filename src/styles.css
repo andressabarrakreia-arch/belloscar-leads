@@ -1652,6 +1652,24 @@ th {
   background: rgba(192, 32, 38, 0.08);
 }
 
+.agencia-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.agencia-toolbar h2 {
+  margin: 0;
+}
+
+.card input.agencia-input {
+  width: 9.5rem;
+  min-width: 8rem;
+  padding: 6px 8px;
+}
+
 .th-sort {
   display: inline-flex;
   align-items: center;

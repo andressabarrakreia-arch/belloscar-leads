@@ -158,6 +158,10 @@ const CAMPANHAS_TITLES: { match: (path: string) => boolean; chrome: PageChrome }
     match: (p) => p.startsWith("/campanhas/formularios"),
     chrome: { eyebrow: "Campanhas", title: "Leads por formulário", moduleId: "campanhas" },
   },
+  {
+    match: (p) => p.startsWith("/campanhas/leads-agencia"),
+    chrome: { eyebrow: "Campanhas", title: "Leads por Agência", moduleId: "campanhas" },
+  },
 ];
 
 export function resolvePageChrome(pathname: string, mode: ShellMode): PageChrome {

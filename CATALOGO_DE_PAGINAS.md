@@ -45,6 +45,7 @@ Campanhas Dashboard=https://andressacarmetrics.com.br/#/campanhas
 Campanhas Atendentes=https://andressacarmetrics.com.br/#/campanhas/atendentes
 Campanhas Comparar=https://andressacarmetrics.com.br/#/campanhas/comparar
 Campanhas Leads por formulário=https://andressacarmetrics.com.br/#/campanhas/formularios
+Campanhas Leads por Agência=https://andressacarmetrics.com.br/#/campanhas/leads-agencia
 ```
 
 ## Subpáginas — Análise de Agendamentos

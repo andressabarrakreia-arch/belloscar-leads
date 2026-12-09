@@ -60,6 +60,8 @@ export type LeadAtendimentoItem = {
   tipoProposta: TipoProposta;
   /** Status do LEADS GERAL (Pendente/Descartado não contam atendimento). */
   status?: string;
+  /** Coluna "veiculo interesse" do LEADS GERAL. */
+  veiculoInteresse?: string;
 };
 
 /**
@@ -77,6 +79,8 @@ export type RealizadoItem = {
   tipoProposta: TipoProposta;
   cliente: string;
   celular: string;
+  /** Coluna "veiculo interesse", quando a planilha de realizados traz. */
+  veiculoInteresse?: string;
 };
 
 /**

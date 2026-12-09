@@ -37,6 +37,7 @@ export const MODULES: AppModule[] = [
       { to: "/campanhas/atendentes", label: "Atendentes" },
       { to: "/campanhas/comparar", label: "Comparar" },
       { to: "/campanhas/formularios", label: "Leads por formulário" },
+      { to: "/campanhas/leads-agencia", label: "Leads por Agência" },
     ],
   },
   {

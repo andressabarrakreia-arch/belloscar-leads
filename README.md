@@ -32,6 +32,7 @@ A página lê o JSON publicado de Agendamentos e aplica esse recorte no navegado
 | Atendentes | `#/campanhas/atendentes` |
 | Comparar períodos | `#/campanhas/comparar` |
 | Leads por formulário | `#/campanhas/formularios` |
+| Leads por Agência | `#/campanhas/leads-agencia` |
 
 ### Atualizar os números de Campanhas
 
