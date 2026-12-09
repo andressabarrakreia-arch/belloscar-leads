@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T19:47:07.999Z",
+  "updatedAt": "2026-12-09T19:50:16.439Z",
   "byId": {
+    "10356653": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10356819": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10356826": {
+      "agencia": "NEXHOR",
+      "campanha": "RENEGADE PRATA"
+    },
+    "10356965": {
+      "agencia": "A&G",
+      "campanha": "RAV4 VERMELHA HIBRIDA"
+    },
     "10357891": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
