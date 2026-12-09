@@ -94,12 +94,12 @@ export function Compare() {
 
   const result = useMemo(() => {
     if (!fromA || !toA || !fromB || !toB) return null;
-    const identity = { sdr: filters.sdr, canal: filters.canal };
+    const identity = { sdr: filters.sdr, canal: filters.canal, agencia: filters.agencia };
     return {
       a: sliceCampanhas(rows, { ...identity, from: fromA, to: toA }).kpis,
       b: sliceCampanhas(rows, { ...identity, from: fromB, to: toB }).kpis,
     };
-  }, [rows, filters.sdr, filters.canal, fromA, toA, fromB, toB]);
+  }, [rows, filters.sdr, filters.canal, filters.agencia, fromA, toA, fromB, toB]);
 
   if (loading) return <p className="muted">Carregando campanhas…</p>;
   if (error) return <p className="error">{error}</p>;
@@ -107,10 +107,12 @@ export function Compare() {
   return (
     <>
       <CampanhasFilters
-        filters={{ sdr: filters.sdr, canal: filters.canal }}
+        filters={{ sdr: filters.sdr, canal: filters.canal, agencia: filters.agencia }}
         sdrs={sdrs}
         showPeriod={false}
-        onChange={(next) => setFilters({ sdr: next.sdr, canal: next.canal })}
+        onChange={(next) =>
+          setFilters({ sdr: next.sdr, canal: next.canal, agencia: next.agencia })
+        }
       />
 
       <div className="filters filters--compare" role="search" aria-label="Filtros do período">

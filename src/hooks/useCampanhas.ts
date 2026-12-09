@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { indexCampanhas, type CampanhaRecord } from "../lib/campanhas/analytics";
+import { loadAgenciaNotas, type AgenciaNota } from "../lib/campanhas/agenciaNotas";
 import { SCHEDULING_DATA_URL } from "../lib/scheduling/storage";
 import { normalizeSchedulingDataset } from "../lib/scheduling/mergeById";
 import type { SchedulingDataset } from "../lib/scheduling/types";
@@ -10,8 +11,10 @@ import type { SchedulingDataset } from "../lib/scheduling/types";
  */
 export function useCampanhas() {
   const [dataset, setDataset] = useState<SchedulingDataset | null>(null);
+  const [agenciaById, setAgenciaById] = useState<Record<string, AgenciaNota>>({});
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  const [notasProntas, setNotasProntas] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -34,10 +37,27 @@ export function useCampanhas() {
     };
   }, []);
 
-  const rows = useMemo<CampanhaRecord[]>(
-    () => (dataset ? indexCampanhas(dataset) : []),
-    [dataset]
-  );
+  useEffect(() => {
+    let cancelled = false;
+    loadAgenciaNotas()
+      .then((file) => {
+        if (!cancelled) setAgenciaById(file.byId);
+      })
+      .finally(() => {
+        if (!cancelled) setNotasProntas(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
-  return { dataset, rows, loading, error };
+  const rows = useMemo<CampanhaRecord[]>(() => {
+    if (!dataset) return [];
+    return indexCampanhas(dataset).map((row) => ({
+      ...row,
+      agencia: agenciaById[row.id]?.agencia || "",
+    }));
+  }, [dataset, agenciaById]);
+
+  return { dataset, rows, agenciaById, loading: loading || !notasProntas, error };
 }

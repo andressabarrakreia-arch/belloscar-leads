@@ -6,6 +6,7 @@ import {
   monthKeyFromRange,
   type CampanhaFilters,
 } from "../lib/campanhas/analytics";
+import { AGENCIAS } from "../lib/campanhas/agenciaNotas";
 import { META_CANAIS, type MetaCanal } from "../lib/campanhas/metaOrigem";
 import { currentMonthKey, currentMonthRange } from "../lib/dates";
 
@@ -33,7 +34,7 @@ export function CampanhasFilters({
   const periodFora = showPeriod && (from !== padrao.from || to !== padrao.to);
   const monthChoices = months.includes(monthPadrao) ? months : [monthPadrao, ...months];
 
-  const active = Boolean(filters.canal || filters.sdr || periodFora);
+  const active = Boolean(filters.canal || filters.sdr || filters.agencia || periodFora);
 
   return (
     <FiltersPanel active={active} label="filtros">
@@ -112,6 +113,21 @@ export function CampanhasFilters({
             {META_CANAIS.map((canal) => (
               <option key={canal} value={canal}>
                 {canal}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Agência
+          <select
+            className={filterActiveClass(Boolean(filters.agencia))}
+            value={filters.agencia || ""}
+            onChange={(e) => onChange({ ...filters, agencia: e.target.value || undefined })}
+          >
+            <option value="">Todas</option>
+            {AGENCIAS.map((agencia) => (
+              <option key={agencia} value={agencia}>
+                {agencia}
               </option>
             ))}
           </select>

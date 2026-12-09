@@ -9,6 +9,7 @@ import { VegaBarras } from "../components/viz/VegaBarras";
 import { phoneKey } from "../lib/campanhas/phoneMatch";
 import { CHART_COLORS } from "../components/charts/chartTheme";
 import { Card } from "../components/ui/card";
+import { AGENCIAS } from "../lib/campanhas/agenciaNotas";
 import { useCampanhas } from "../hooks/useCampanhas";
 import {
   buildFormularioReport,
@@ -124,7 +125,7 @@ function mergeCampanhas(a: FormularioScore[], b: FormularioScore[]): CampanhaCom
 }
 
 export function FormLeads() {
-  const { dataset, loading, error } = useCampanhas();
+  const { dataset, agenciaById, loading, error } = useCampanhas();
   const [filters, setFilters] = useState<FormularioFilters>(() => currentMonthRange());
   const [openMissing, setOpenMissing] = useState(false);
   const [comparar, setComparar] = useState(false);
@@ -154,9 +155,10 @@ export function FormLeads() {
         dataset?.items || [],
         dataset?.realizados || [],
         dataset?.sucessosEventos || [],
-        scoped
+        scoped,
+        agenciaById
       ),
-    [leads, dataset, scoped]
+    [leads, dataset, scoped, agenciaById]
   );
   const reportA = useMemo(() => {
     if (!comparar) return null;
@@ -165,9 +167,10 @@ export function FormLeads() {
       dataset?.items || [],
       dataset?.realizados || [],
       dataset?.sucessosEventos || [],
-      { from: fromA, to: toA, formulario: scoped.formulario }
+      { from: fromA, to: toA, formulario: scoped.formulario, agencia: scoped.agencia },
+      agenciaById
     );
-  }, [comparar, leads, dataset, fromA, toA, scoped.formulario]);
+  }, [comparar, leads, dataset, fromA, toA, scoped.formulario, scoped.agencia, agenciaById]);
   const reportB = useMemo(() => {
     if (!comparar) return null;
     return buildFormularioReport(
@@ -175,9 +178,10 @@ export function FormLeads() {
       dataset?.items || [],
       dataset?.realizados || [],
       dataset?.sucessosEventos || [],
-      { from: fromB, to: toB, formulario: scoped.formulario }
+      { from: fromB, to: toB, formulario: scoped.formulario, agencia: scoped.agencia },
+      agenciaById
     );
-  }, [comparar, leads, dataset, fromB, toB, scoped.formulario]);
+  }, [comparar, leads, dataset, fromB, toB, scoped.formulario, scoped.agencia, agenciaById]);
   const compareKpis = useMemo(
     () => (reportA && reportB ? mergeCompareKpis(reportA, reportB) : []),
     [reportA, reportB]
@@ -206,7 +210,7 @@ export function FormLeads() {
   const monthPadrao = currentMonthKey();
   const monthChoices = months.includes(monthPadrao) ? months : [monthPadrao, ...months];
   const periodFora = scoped.from !== padrao.from || scoped.to !== padrao.to;
-  const active = Boolean(scoped.formulario || periodFora);
+  const active = Boolean(scoped.formulario || scoped.agencia || periodFora);
   const periodoLabel = selectedMonth
     ? formatMonthLabel(selectedMonth)
     : formatDateRangeLabel(scoped.from!, scoped.to!);
@@ -303,6 +307,23 @@ export function FormLeads() {
                   {formularios.map((nome) => (
                     <option key={nome} value={nome}>
                       {nome}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Agência
+                <select
+                  className={filterActiveClass(Boolean(scoped.agencia))}
+                  value={scoped.agencia || ""}
+                  onChange={(event) =>
+                    setFilters({ ...filters, agencia: event.target.value || undefined })
+                  }
+                >
+                  <option value="">Todas</option>
+                  {AGENCIAS.map((agencia) => (
+                    <option key={agencia} value={agencia}>
+                      {agencia}
                     </option>
                   ))}
                 </select>

@@ -24,6 +24,8 @@ export type CampanhaRecord = {
   vendedor: string | null;
   dataSucesso: string | null;
   tipoProposta: TipoProposta | string;
+  /** Agência anotada em Leads por Agência. Vazio = ainda não escolhida. */
+  agencia: string;
 };
 
 export type CampanhaFilters = {
@@ -31,6 +33,8 @@ export type CampanhaFilters = {
   to?: string;
   sdr?: string;
   canal?: MetaCanal | "";
+  /** A&G ou NEXHOR, preenchido em Leads por Agência. */
+  agencia?: string;
 };
 
 export type CampanhaKpis = {
@@ -62,6 +66,7 @@ function inRange(date: string | null, filters: CampanhaFilters): boolean {
 function passesIdentity(row: CampanhaRecord, filters: CampanhaFilters): boolean {
   if (filters.canal && !row.tokens.includes(filters.canal)) return false;
   if (filters.sdr && row.sdr !== filters.sdr) return false;
+  if (filters.agencia && row.agencia !== filters.agencia) return false;
   return true;
 }
 
@@ -90,6 +95,7 @@ export function indexCampanhas(dataset: SchedulingDataset): CampanhaRecord[] {
       vendedor: null,
       dataSucesso: null,
       tipoProposta: lead.tipoProposta || "não informado(celulas em branco)",
+      agencia: "",
     });
   }
 

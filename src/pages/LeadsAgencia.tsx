@@ -4,6 +4,7 @@ import { InteractiveTable, type TableColumn } from "../components/InteractiveTab
 import { InfoTip } from "../components/InfoTip";
 import { useCampanhas } from "../hooks/useCampanhas";
 import {
+  AGENCIAS,
   fileFromDraft,
   loadAgenciaNotas,
   saveLocalAgenciaNotas,
@@ -41,8 +42,6 @@ function formatIso(iso: string | null | undefined): string {
 function simNao(value: boolean) {
   return <span className={value ? "positive" : "zero"}>{value ? "Sim" : "Não"}</span>;
 }
-
-const AGENCIAS = ["A&G", "NEXHOR"] as const;
 
 function ehSucesso(status: string, dataSucesso: string | null): boolean {
   if (dataSucesso) return true;

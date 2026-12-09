@@ -1,3 +1,7 @@
+export const AGENCIAS = ["A&G", "NEXHOR"] as const;
+
+export type AgenciaNome = (typeof AGENCIAS)[number];
+
 export type AgenciaNota = {
   agencia: string;
   campanha: string;

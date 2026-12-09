@@ -11,6 +11,8 @@ export type FormularioFilters = {
   from?: string;
   to?: string;
   formulario?: string;
+  /** A&G ou NEXHOR, anotado no ID do atendimento. */
+  agencia?: string;
 };
 
 export type CrossedFormLead = {
@@ -127,7 +129,8 @@ export function buildFormularioReport(
   items: AgendamentoItem[],
   realizados: RealizadoItem[],
   sucessos: SucessoItem[],
-  filters: FormularioFilters
+  filters: FormularioFilters,
+  agenciaById: Record<string, { agencia?: string }> = {}
 ): FormularioReport {
   const byId = new Map<string, IdSnap>();
   const phones = new Map<string, Set<string>>();
@@ -205,6 +208,9 @@ export function buildFormularioReport(
       if (!snap || score(found) > score(snap) || (score(found) === score(snap) && rankDate(found) > rankDate(snap))) {
         snap = found;
       }
+    }
+    if (filters.agencia && (snap ? agenciaById[snap.id]?.agencia : "") !== filters.agencia) {
+      continue;
     }
     if (criadoAqui) {
       total += 1;
