@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-09T19:01:30.991Z",
+  "updatedAt": "2026-12-09T19:04:22.539Z",
   "byId": {
+    "10377521": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10377546": {
+      "agencia": "",
+      "campanha": "INDEFINIDO/VIDEO ALEATORIO"
+    },
+    "10378047": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
     "10378274": {
       "agencia": "A&G",
       "campanha": "VENDA SEU CARRO"
