@@ -1,4 +1,17 @@
 {
-  "updatedAt": "",
-  "byId": {}
+  "updatedAt": "2026-12-09T18:52:52.908Z",
+  "byId": {
+    "10384399": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10388415": {
+      "agencia": "A&G",
+      "campanha": "RAV4 VERMELHA HIBRIDA"
+    },
+    "10388505": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    }
+  }
 }
