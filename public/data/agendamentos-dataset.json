@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-09T12:16:58.026Z",
+  "updatedAt": "2026-12-09T12:42:45.487Z",
   "imports": [
+    {
+      "fileName": "sucessos (12).xlsx",
+      "label": "sucessos (12).xlsx",
+      "kind": "sucessos",
+      "at": "2026-12-09T12:42:45.487Z",
+      "received": 26,
+      "kept": 26,
+      "removed": 0,
+      "enriched": 0,
+      "notes": [
+        "SUCESSOS: 966 eventos únicos (Finalizado em)",
+        "Reconciliação: coleções já alinhadas por ID"
+      ]
+    },
     {
       "fileName": "leads-recebidos-09-12-2026-09_11.csv",
       "label": "leads-recebidos-09-12-2026-09_11.csv",
@@ -1243,19 +1257,6 @@
       "notes": [
         "REALIZADOS: 22641 atendimentos únicos (Atendido em / Visita em)",
         "Reconciliação: tipo de proposta preenchido em 24 registros"
-      ]
-    },
-    {
-      "fileName": "agendamentos até 25_10.xlsx",
-      "label": "agendamentos até 25_10.xlsx",
-      "kind": "agendamentos",
-      "at": "2026-10-26T16:04:47.538Z",
-      "received": 981,
-      "kept": 15,
-      "removed": 0,
-      "enriched": 966,
-      "notes": [
-        "Reconciliação: origem preenchida em 8 agendamentos (cruzamento por ID)"
       ]
     }
   ],
@@ -89276,9 +89277,9 @@
       "vendedor": "BRUNO PROSPECÇÃO",
       "tipoProposta": "Troca",
       "teveVisita": true,
-      "status": "Insucesso",
+      "status": "Sucesso",
       "origem": "OLX Vendedores",
-      "motivoInsucesso": "Atendimento sem posicionamento no período de 7 dias após a data de agendamento",
+      "motivoInsucesso": null,
       "cliente": "Nicolas",
       "celular": "41988856543",
       "email": "",
@@ -621104,6 +621105,266 @@
       "origem": "Google Site",
       "cliente": "FABIO MARTINEZ BELTRAMELLI",
       "celular": "(41)99957-1039"
+    },
+    {
+      "id": "10242454",
+      "dataFinalizado": "2026-12-08",
+      "sdr": "Allan Junior Dos Santos Ramos",
+      "vendedor": "Celso Fofo",
+      "tipoProposta": "Troca",
+      "origem": "Mercado Livre WhatsApp",
+      "cliente": "Fabiano",
+      "celular": "(42)9141-0053"
+    },
+    {
+      "id": "10335227",
+      "dataFinalizado": "2026-12-08",
+      "sdr": "Liriane Larissa Ribeiro",
+      "vendedor": "Liriane Larissa Ribeiro",
+      "tipoProposta": "Consignação",
+      "origem": "OLX Vendedores",
+      "cliente": "Sairo",
+      "celular": "(41)98451-6226"
+    },
+    {
+      "id": "10375252",
+      "dataFinalizado": "2026-12-08",
+      "sdr": "Recepção",
+      "vendedor": "Anderson Pires Lopes",
+      "tipoProposta": "Compra",
+      "origem": "Carteira",
+      "cliente": "Ilse",
+      "celular": "(41)99806-4605"
+    },
+    {
+      "id": "10365779",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Thayna PRE-VENDAS",
+      "vendedor": "Elecir",
+      "tipoProposta": "Venda",
+      "origem": "BOT A&G",
+      "cliente": "João",
+      "celular": "(41)99733-3787"
+    },
+    {
+      "id": "10364898",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Recepção",
+      "vendedor": "Gabriel Willyan Santana da Silva",
+      "tipoProposta": "Consignação",
+      "origem": "Carteira",
+      "cliente": "caio cezar guilardcci",
+      "celular": "(41)99209-9019"
+    },
+    {
+      "id": "10364315",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Thayna PRE-VENDAS",
+      "vendedor": "Dimas Noldin",
+      "tipoProposta": "Venda",
+      "origem": "OLX Vendedores",
+      "cliente": "Bruno",
+      "celular": "(41)99245-2555"
+    },
+    {
+      "id": "10364693",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Recepção",
+      "vendedor": "ERICK EZEQUIEL DE OLIVEIRA",
+      "tipoProposta": "Venda",
+      "origem": "Carteira",
+      "cliente": "EVANDRO",
+      "celular": "(41)98515-9751"
+    },
+    {
+      "id": "10340516",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Ana Dal Bello",
+      "vendedor": "Ana Dal Bello",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Carteira",
+      "cliente": "Rodrigo bello",
+      "celular": "(41)99990-0816"
+    },
+    {
+      "id": "10362432",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Ana Dal Bello",
+      "vendedor": "Dimas Noldin",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Carteira",
+      "cliente": "Massaro",
+      "celular": "(41)99127-1974"
+    },
+    {
+      "id": "10361943",
+      "dataFinalizado": "2026-12-07",
+      "sdr": "Andressa K B Kreia",
+      "vendedor": "Márcia",
+      "tipoProposta": "Compra",
+      "origem": "WhatsApp",
+      "cliente": "Nicole Hurst",
+      "celular": "(41)98854-0990"
+    },
+    {
+      "id": "10336084",
+      "dataFinalizado": "2026-12-05",
+      "sdr": "Thayna PRE-VENDAS",
+      "vendedor": "Elecir",
+      "tipoProposta": "Venda",
+      "origem": "SóCarrão",
+      "cliente": "Glauciane",
+      "celular": "(21)99506-4698"
+    },
+    {
+      "id": "10308295",
+      "dataFinalizado": "2026-12-05",
+      "sdr": "Allan Junior Dos Santos Ramos",
+      "vendedor": "ERICK EZEQUIEL DE OLIVEIRA",
+      "tipoProposta": "Compra",
+      "origem": "WhatsApp Instagram Ads",
+      "cliente": "Marcelo Brim",
+      "celular": "(41)99633-7615"
+    },
+    {
+      "id": "10334735",
+      "dataFinalizado": "2026-12-05",
+      "sdr": "Andressa K B Kreia",
+      "vendedor": "ERICK EZEQUIEL DE OLIVEIRA",
+      "tipoProposta": "Troca",
+      "origem": "Carteira",
+      "cliente": "JAIME",
+      "celular": "(41)99171-8884"
+    },
+    {
+      "id": "10279113",
+      "dataFinalizado": "2026-12-04",
+      "sdr": "Recepção",
+      "vendedor": "Celso Fofo",
+      "tipoProposta": "Troca",
+      "origem": "Carteira",
+      "cliente": "Vilson",
+      "celular": "(41)99961-8023"
+    },
+    {
+      "id": "10084009",
+      "dataFinalizado": "2026-12-04",
+      "sdr": "Recepção",
+      "vendedor": "BRUNO PROSPECÇÃO",
+      "tipoProposta": "Troca",
+      "origem": "OLX Vendedores",
+      "cliente": "Nicolas",
+      "celular": "(41)98885-6543"
+    },
+    {
+      "id": "10311966",
+      "dataFinalizado": "2026-12-03",
+      "sdr": "Ana Dal Bello",
+      "vendedor": "Ana Dal Bello",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Carteira",
+      "cliente": "Autox",
+      "celular": "(41)99900-0000"
+    },
+    {
+      "id": "10308650",
+      "dataFinalizado": "2026-12-03",
+      "sdr": "Andressa K B Kreia",
+      "vendedor": "Filipe Portes",
+      "tipoProposta": "Venda",
+      "origem": "LINK AUTO",
+      "cliente": "EDERSON MARCOS ASSIS",
+      "celular": "(42)99804-1856"
+    },
+    {
+      "id": "10305616",
+      "dataFinalizado": "2026-12-03",
+      "sdr": "João Passine",
+      "vendedor": "Ana Dal Bello",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Carteira",
+      "cliente": "JAIRO GILBERTONI FILHO",
+      "celular": "(41)99961-5961"
+    },
+    {
+      "id": "10293243",
+      "dataFinalizado": "2026-12-03",
+      "sdr": "Thayna PRE-VENDAS",
+      "vendedor": "Dimas Noldin",
+      "tipoProposta": "Compra",
+      "origem": "Carteira BOT A&G",
+      "cliente": "PAULO",
+      "celular": "(41)98479-8648"
+    },
+    {
+      "id": "10261958",
+      "dataFinalizado": "2026-12-02",
+      "sdr": "Andressa K B Kreia",
+      "vendedor": "Dimas Noldin",
+      "tipoProposta": "Consignação",
+      "origem": "Carteira",
+      "cliente": "RICARDO/JULIANA",
+      "celular": "(41)98749-6467"
+    },
+    {
+      "id": "10292612",
+      "dataFinalizado": "2026-12-02",
+      "sdr": "Ana Dal Bello",
+      "vendedor": "ERICK EZEQUIEL DE OLIVEIRA",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Carteira",
+      "cliente": "Claudio",
+      "celular": "(41)99861-6330"
+    },
+    {
+      "id": "10253690",
+      "dataFinalizado": "2026-12-02",
+      "sdr": "Recepção",
+      "vendedor": "Celso Fofo",
+      "tipoProposta": "Consignação",
+      "origem": "WhatsApp",
+      "cliente": "EDUARDO",
+      "celular": "(41)98787-0129"
+    },
+    {
+      "id": "10289102",
+      "dataFinalizado": "2026-12-02",
+      "sdr": "Thayna PRE-VENDAS",
+      "vendedor": "Anderson Pires Lopes",
+      "tipoProposta": "Venda",
+      "origem": "Telefone",
+      "cliente": "Renato",
+      "celular": "(41)99996-6167"
+    },
+    {
+      "id": "10248689",
+      "dataFinalizado": "2026-12-01",
+      "sdr": "Allan Junior Dos Santos Ramos",
+      "vendedor": "Anderson Pires Lopes",
+      "tipoProposta": "Compra",
+      "origem": "WhatsApp Instagram Ads",
+      "cliente": "Jessica",
+      "celular": "(41)99557-8819"
+    },
+    {
+      "id": "10270130",
+      "dataFinalizado": "2026-12-01",
+      "sdr": "Liriane Larissa Ribeiro",
+      "vendedor": "Liriane Larissa Ribeiro",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Webmotors Vendedores",
+      "cliente": "cezar",
+      "celular": "(41)99802-0004"
+    },
+    {
+      "id": "10273262",
+      "dataFinalizado": "2026-12-01",
+      "sdr": "Ana Dal Bello",
+      "vendedor": "Gabriel Willyan Santana da Silva",
+      "tipoProposta": "não informado(celulas em branco)",
+      "origem": "Carteira",
+      "cliente": "Eduardo",
+      "celular": "(41)99949-7126"
     }
   ],
   "leadsCampanha": [
