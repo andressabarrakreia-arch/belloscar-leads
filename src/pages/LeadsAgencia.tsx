@@ -10,6 +10,8 @@ import {
   AGENCIA_NOTAS_GITHUB_PATH,
   type AgenciaNota,
 } from "../lib/campanhas/agenciaNotas";
+import { currentMonthRange, formatDateRangeLabel } from "../lib/dates";
+import { formatMonthLabel } from "../lib/campanhas/analytics";
 import { getStoredToken, publishJsonToGitHub } from "../lib/githubPublish";
 import type { CampanhaRecord } from "../lib/campanhas/analytics";
 import type { LeadAtendimentoItem, RealizadoItem } from "../lib/scheduling/types";
@@ -26,6 +28,7 @@ type LeadRow = {
   cliente: string;
   celular: string;
   veiculoInteresse: string;
+  sucesso: boolean;
 };
 
 function formatIso(iso: string | null | undefined): string {
@@ -40,6 +43,16 @@ function simNao(value: boolean) {
 }
 
 const AGENCIAS = ["A&G", "NEXHOR"] as const;
+
+function ehSucesso(status: string, dataSucesso: string | null): boolean {
+  if (dataSucesso) return true;
+  const texto = status
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .trim()
+    .toLowerCase();
+  return texto === "sucesso";
+}
 
 function buildRows(
   campanhas: CampanhaRecord[],
@@ -63,6 +76,7 @@ function buildRows(
       cliente: real?.cliente?.trim() || "—",
       celular: real?.celular?.trim() || "—",
       veiculoInteresse: lead?.veiculoInteresse?.trim() || real?.veiculoInteresse?.trim() || "—",
+      sucesso: ehSucesso(lead?.status || "", row.dataSucesso),
     };
   });
 }
@@ -71,8 +85,9 @@ export function LeadsAgencia() {
   const { dataset, rows, loading, error: loadError } = useCampanhas();
   const [draft, setDraft] = useState<Record<string, AgenciaNota>>({});
   const [notesReady, setNotesReady] = useState(false);
-  const [from, setFrom] = useState("");
-  const [to, setTo] = useState("");
+  const mesVigente = currentMonthRange();
+  const [from, setFrom] = useState(mesVigente.from);
+  const [to, setTo] = useState(mesVigente.to);
   const [agenciaFiltro, setAgenciaFiltro] = useState("");
   const [campanhaFiltro, setCampanhaFiltro] = useState("");
   const [busy, setBusy] = useState(false);
@@ -107,19 +122,40 @@ export function LeadsAgencia() {
     return [...nomes].sort((a, b) => a.localeCompare(b, "pt-BR"));
   }, [draft]);
 
+  const desde = from || mesVigente.from;
+  const ate = to || mesVigente.to;
+  const periodoPadrao = desde === mesVigente.from && ate === mesVigente.to;
+
   const visible = useMemo(() => {
     const campanha = campanhaFiltro.trim().toLowerCase();
     return tableRows.filter((row) => {
-      if (from && (!row.criadoEm || row.criadoEm < from)) return false;
-      if (to && (!row.criadoEm || row.criadoEm > to)) return false;
+      if (!row.criadoEm || row.criadoEm < desde || row.criadoEm > ate) return false;
       const nota = draft[row.id];
       if (agenciaFiltro && (nota?.agencia || "") !== agenciaFiltro) return false;
       if (campanha && !(nota?.campanha || "").toLowerCase().includes(campanha)) return false;
       return true;
     });
-  }, [tableRows, draft, from, to, agenciaFiltro, campanhaFiltro]);
+  }, [tableRows, draft, desde, ate, agenciaFiltro, campanhaFiltro]);
 
-  const filtrosAtivos = Boolean(from || to || agenciaFiltro || campanhaFiltro);
+  const filtrosAtivos = Boolean(!periodoPadrao || agenciaFiltro || campanhaFiltro);
+
+  const resumo = useMemo(() => {
+    const campanha = campanhaFiltro.trim().toLowerCase();
+    const base = tableRows.filter((row) => {
+      if (!row.criadoEm || row.criadoEm < desde || row.criadoEm > ate) return false;
+      if (campanha && !(draft[row.id]?.campanha || "").toLowerCase().includes(campanha)) return false;
+      return true;
+    });
+    return AGENCIAS.map((agencia) => {
+      const lista = base.filter((row) => draft[row.id]?.agencia === agencia);
+      return {
+        agencia,
+        atendimentos: lista.length,
+        visitas: lista.filter((row) => row.visita).length,
+        sucessos: lista.filter((row) => row.sucesso).length,
+      };
+    });
+  }, [tableRows, draft, desde, ate, campanhaFiltro]);
 
   function edit(id: string, field: keyof AgenciaNota, value: string) {
     setDraft((current) => ({
@@ -259,8 +295,10 @@ export function LeadsAgencia() {
           </button>
         </div>
         <p className="muted" style={{ marginTop: 4 }}>
-          {visible.length.toLocaleString("pt-BR")} de {tableRows.length.toLocaleString("pt-BR")}{" "}
-          atendimentos
+          {visible.length.toLocaleString("pt-BR")} atendimentos ·{" "}
+          {periodoPadrao
+            ? `${formatMonthLabel(mesVigente.from.slice(0, 7))} (mês vigente)`
+            : formatDateRangeLabel(desde, ate)}
           {!notesReady ? " · carregando anotações…" : ""}
         </p>
         {error ? <p className="error">{error}</p> : null}
@@ -270,7 +308,7 @@ export function LeadsAgencia() {
             Criado de
             <input
               type="date"
-              className={filterActiveClass(Boolean(from))}
+              className={filterActiveClass(desde !== mesVigente.from)}
               value={from}
               onChange={(event) => setFrom(event.target.value)}
             />
@@ -279,7 +317,7 @@ export function LeadsAgencia() {
             Criado até
             <input
               type="date"
-              className={filterActiveClass(Boolean(to))}
+              className={filterActiveClass(ate !== mesVigente.to)}
               value={to}
               onChange={(event) => setTo(event.target.value)}
             />
@@ -317,13 +355,36 @@ export function LeadsAgencia() {
           {filtrosAtivos ? (
             <ClearFiltersButton
               onClick={() => {
-                setFrom("");
-                setTo("");
+                setFrom(mesVigente.from);
+                setTo(mesVigente.to);
                 setAgenciaFiltro("");
                 setCampanhaFiltro("");
               }}
             />
           ) : null}
+        </div>
+        <div className="agencia-resumo">
+          {resumo.map((item) => (
+            <article key={item.agencia} className={item.agencia === "A&G" ? "is-ag" : "is-nex"}>
+              <header>
+                <span className="agencia-resumo__marca">{item.agencia}</span>
+              </header>
+              <div className="agencia-resumo__nums">
+                <div>
+                  <strong>{item.atendimentos.toLocaleString("pt-BR")}</strong>
+                  <span>Atendimentos</span>
+                </div>
+                <div>
+                  <strong>{item.visitas.toLocaleString("pt-BR")}</strong>
+                  <span>Visitas</span>
+                </div>
+                <div>
+                  <strong className="is-sucesso">{item.sucessos.toLocaleString("pt-BR")}</strong>
+                  <span>Sucessos</span>
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
 
