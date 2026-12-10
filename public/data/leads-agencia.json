@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-10T19:15:20.896Z",
+  "updatedAt": "2026-12-10T19:56:51.480Z",
   "byId": {
+    "10331729": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10331745": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10331960": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
     "10332053": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
