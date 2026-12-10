@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-10T17:29:56.849Z",
+  "updatedAt": "2026-12-10T17:35:54.374Z",
   "byId": {
+    "10347976": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10347992": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10348441": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10348580": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10348590": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10348684": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10348947": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER PRATA"
+    },
+    "10349075": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10349303": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10349331": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10349335": {
       "agencia": "NEXHOR",
       "campanha": "ASX"
