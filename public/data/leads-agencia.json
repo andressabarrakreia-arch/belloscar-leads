@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-09T19:54:18.613Z",
+  "updatedAt": "2026-12-10T17:29:56.849Z",
   "byId": {
+    "10349335": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10349657": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER PRATA"
+    },
+    "10349827": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10350572": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10350600": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10350732": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10351136": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10351373": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10351725": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10351902": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10351942": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10352117": {
+      "agencia": "NEXHOR",
+      "campanha": "YARIS"
+    },
+    "10352146": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10352195": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10352240": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10352564": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10352618": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10352635": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10352722": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10352725": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10352910": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10353339": {
+      "agencia": "",
+      "campanha": "VOLVO VERMELHA"
+    },
+    "10353378": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10353699": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10353947": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10354202": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10354375": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10354587": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10354646": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10354742": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10354746": {
+      "agencia": "A&G",
+      "campanha": "MERCEDES CLA200"
+    },
+    "10354819": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10355769": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10355775": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10356018": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10356624": {
+      "agencia": "A&G",
+      "campanha": "HRV AZUL"
+    },
     "10356653": {
       "agencia": "A&G",
       "campanha": "VENDA SEU CARRO"
