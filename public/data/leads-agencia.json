@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:51:48.699Z",
+  "updatedAt": "2026-12-12T14:48:38.317Z",
   "byId": {
     "10270003": {
       "agencia": "A&G",
@@ -181,13 +181,85 @@
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10305163": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10306093": {
+      "agencia": "NEXHOR",
+      "campanha": "RENEGADE PRETA"
+    },
+    "10306273": {
+      "agencia": "NEXHOR",
+      "campanha": "ELÉTRICOS E HÍBRIDOS"
+    },
+    "10306623": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
     "10306692": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10306996": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
+    "10307110": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10307220": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10307260": {
+      "agencia": "A&G",
+      "campanha": "BENTLEY"
+    },
+    "10307321": {
+      "agencia": "NEXHOR",
+      "campanha": "RENEGADE PRATA"
+    },
     "10307747": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10308295": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10309229": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10309512": {
+      "agencia": "NEXHOR",
+      "campanha": "ELÉTRICOS E HÍBRIDOS"
+    },
+    "10309757": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10309822": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10309852": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
+    "10309971": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
+    "10310619": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10311765": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
     },
     "10312103": {
       "agencia": "A&G",
@@ -196,6 +268,46 @@
     "10312310": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10313334": {
+      "agencia": "NEXHOR",
+      "campanha": "HRV PRATA"
+    },
+    "10313410": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10313508": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10313568": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10313676": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10314203": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10314541": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10314587": {
+      "agencia": "",
+      "campanha": "INDEFINIDO/VIDEO ALEATORIO"
+    },
+    "10314682": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10314771": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
     },
     "10314786": {
       "agencia": "NEXHOR",
