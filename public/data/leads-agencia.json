@@ -1,9 +1,57 @@
 {
-  "updatedAt": "2026-12-12T17:58:14.780Z",
+  "updatedAt": "2026-12-12T18:04:12.791Z",
   "byId": {
+    "10268147": {
+      "agencia": "A&G",
+      "campanha": "BENTLEY"
+    },
+    "10268468": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10269460": {
+      "agencia": "NEXHOR",
+      "campanha": "HB20 DOURADO"
+    },
+    "10269622": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10269655": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10269789": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10270003": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10270088": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10270362": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10270388": {
+      "agencia": "A&G",
+      "campanha": "BENTLEY"
+    },
+    "10270460": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10270514": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10270586": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
     },
     "10270689": {
       "agencia": "NEXHOR",
