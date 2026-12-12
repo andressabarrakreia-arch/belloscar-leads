@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:48:38.317Z",
+  "updatedAt": "2026-12-12T15:18:55.320Z",
   "byId": {
     "10270003": {
       "agencia": "A&G",
@@ -141,21 +141,45 @@
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10299484": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10299489": {
-      "agencia": "",
+      "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
     "10299626": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10299640": {
+      "agencia": "NEXHOR",
+      "campanha": "CIVIC CINZA"
+    },
+    "10300256": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10300297": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
     "10300930": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10300972": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10300976": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10302523": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
     },
     "10302683": {
       "agencia": "A&G",
@@ -164,6 +188,10 @@
     "10303346": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10303567": {
+      "agencia": "A&G",
+      "campanha": "NIVUS PRETO"
     },
     "10303851": {
       "agencia": "A&G",
@@ -176,6 +204,10 @@
     "10304320": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10304577": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
     },
     "10304579": {
       "agencia": "A&G",
