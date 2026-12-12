@@ -1,13 +1,49 @@
 {
-  "updatedAt": "2026-12-12T17:40:41.260Z",
+  "updatedAt": "2026-12-12T17:58:14.780Z",
   "byId": {
     "10270003": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10270689": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
     "10271745": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10272122": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10272419": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10272610": {
+      "agencia": "A&G",
+      "campanha": "VOLVO VERMELHA"
+    },
+    "10273106": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
+    "10273227": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10273394": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
+    "10273650": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10274010": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
     },
     "10274150": {
       "agencia": "A&G",
@@ -17,21 +53,81 @@
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10274509": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10275223": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10275472": {
+      "agencia": "NEXHOR",
+      "campanha": "ELÉTRICOS E HÍBRIDOS"
+    },
+    "10275534": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
     "10275616": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10275869": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10275893": {
+      "agencia": "NEXHOR",
+      "campanha": "C4 CACTUS BRANCO"
+    },
+    "10276109": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES CLA 200"
     },
     "10276227": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10276676": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10277123": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10277427": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10278590": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10278882": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10278977": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10279107": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10279985": {
+      "agencia": "A&G",
+      "campanha": "HRV AZUL"
+    },
     "10280138": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10280480": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
     },
     "10280526": {
       "agencia": "NEXHOR",
