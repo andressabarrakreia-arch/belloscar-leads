@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:21:18.748Z",
+  "updatedAt": "2026-12-12T18:52:18.195Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
@@ -1529,6 +1529,14 @@
       "agencia": "NEXHOR",
       "campanha": "VENDA SEU CARRO"
     },
+    "10386912": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10388243": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER CINZA"
+    },
     "10388415": {
       "agencia": "A&G",
       "campanha": "RAV4 VERMELHA HIBRIDA"
@@ -1536,6 +1544,250 @@
     "10388505": {
       "agencia": "NEXHOR",
       "campanha": "VENDA SEU CARRO"
+    },
+    "10389029": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10389079": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10389147": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10389201": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10389838": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10390374": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10390585": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10391247": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10391689": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10391776": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10391853": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10392085": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES CLA 200"
+    },
+    "10392106": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10392370": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10392942": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10393607": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10394313": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10394542": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10396184": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10396250": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10397021": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10397715": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10397781": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10397862": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10399071": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10399080": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10399082": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10399236": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10399627": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10400070": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10400578": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES A200"
+    },
+    "10400598": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10400788": {
+      "agencia": "A&G",
+      "campanha": "RAV4 VERMELHA HIBRIDA"
+    },
+    "10400858": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10401041": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10401197": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10401309": {
+      "agencia": "A&G",
+      "campanha": "RAV4 VERMELHA HIBRIDA"
+    },
+    "10401683": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10401903": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10402249": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES A200"
+    },
+    "10402713": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10402714": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10403809": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES A200"
+    },
+    "10403990": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10404150": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10405044": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10405217": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10407503": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10410366": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10410428": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10410832": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10410972": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10412796": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10412913": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10415268": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10416587": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10417605": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10418916": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10419231": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10422058": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10424164": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
     }
   }
 }
