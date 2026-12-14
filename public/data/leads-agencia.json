@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:01:18.557Z",
+  "updatedAt": "2026-12-14T14:15:49.590Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
@@ -1801,6 +1801,14 @@
       "agencia": "A&G",
       "campanha": "VENDA SEU CARRO"
     },
+    "10412578": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10412767": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10412796": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
@@ -1809,17 +1817,57 @@
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10413169": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10414009": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10414138": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10414312": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
     "10415268": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10415927": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10415929": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10416235": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
     "10416587": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10417545": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
     "10417605": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10417908": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10417921": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
     },
     "10418916": {
       "agencia": "A&G",
