@@ -74,7 +74,13 @@ export async function loadAgenciaNotas(): Promise<AgenciaNotasFile> {
     /* offline */
   }
   if (published && local) {
-    return timeOf(local.updatedAt) > timeOf(published.updatedAt) ? local : published;
+    const localNewer = timeOf(local.updatedAt) > timeOf(published.updatedAt);
+    const newer = localNewer ? local : published;
+    const older = localNewer ? published : local;
+    return {
+      updatedAt: newer.updatedAt || older.updatedAt,
+      byId: { ...older.byId, ...newer.byId },
+    };
   }
   return published || local || emptyAgenciaNotas();
 }

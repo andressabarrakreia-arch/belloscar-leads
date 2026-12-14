@@ -126,6 +126,8 @@ export type SchedulingDataset = {
   sucessosEventos?: SucessoItem[];
   /** LEADS POR CAMPANHA — formulários do Meta. Não entra nas outras abas. */
   leadsCampanha?: LeadCampanhaItem[];
+  /** Motivo do insucesso por ID. Vale também para IDs que não estão na agenda. */
+  motivosInsucessoPorId?: Record<string, string>;
 };
 
 export type SchedulingFilters = {

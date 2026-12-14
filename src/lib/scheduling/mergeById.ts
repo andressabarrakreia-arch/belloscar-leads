@@ -393,6 +393,18 @@ export function mergeById(
   };
 }
 
+function motivosLimpos(raw: SchedulingDataset["motivosInsucessoPorId"]): Record<string, string> {
+  if (!raw || typeof raw !== "object") return {};
+  const out: Record<string, string> = {};
+  for (const [id, motivo] of Object.entries(raw)) {
+    const texto = String(motivo ?? "").trim();
+    const key = id.trim().replace(/^#/, "");
+    if (!key || !texto || IDS_FORA_DA_BASE.has(key)) continue;
+    out[key] = texto;
+  }
+  return out;
+}
+
 export function emptySchedulingDataset(): SchedulingDataset {
   return {
     updatedAt: new Date().toISOString(),
@@ -402,6 +414,7 @@ export function emptySchedulingDataset(): SchedulingDataset {
     realizados: [],
     sucessosEventos: [],
     leadsCampanha: [],
+    motivosInsucessoPorId: {},
   };
 }
 
@@ -420,6 +433,7 @@ export function normalizeSchedulingDataset(dataset: SchedulingDataset): Scheduli
     realizados: semIdsFora(dataset.realizados),
     sucessosEventos: semIdsFora(dataset.sucessosEventos),
     leadsCampanha: dataset.leadsCampanha ?? [],
+    motivosInsucessoPorId: motivosLimpos(dataset.motivosInsucessoPorId),
   };
 }
 
@@ -658,6 +672,7 @@ export function applySchedulingImport(
         realizados,
         sucessosEventos: base.sucessosEventos,
         leadsCampanha: base.leadsCampanha,
+        motivosInsucessoPorId: motivosLimpos(base.motivosInsucessoPorId),
       },
       meta
     );
@@ -676,6 +691,8 @@ export function applySchedulingImport(
     const items = base.items.map((item) =>
       sucessoIds.has(item.id) ? { ...item, status: "Sucesso" as const, motivoInsucesso: null } : item
     );
+    const motivosInsucessoPorId = motivosLimpos(base.motivosInsucessoPorId);
+    for (const id of sucessoIds) delete motivosInsucessoPorId[id];
     const kept = Math.max(0, sucessosEventos.length - before);
     const enriched = unique.length - kept;
     const meta: SchedulingImportMeta = {
@@ -701,6 +718,7 @@ export function applySchedulingImport(
         realizados: base.realizados,
         sucessosEventos,
         leadsCampanha: base.leadsCampanha,
+        motivosInsucessoPorId,
       },
       meta
     );
@@ -715,15 +733,28 @@ export function applySchedulingImport(
   );
   let agendaItems = items;
   let revived = 0;
-  if (kind === "insucessos") {
+  const motivosInsucessoPorId = motivosLimpos(base.motivosInsucessoPorId);
+  let motivosGravados = 0;
+  if (kind === "insucessos" || kind === "agendamentos") {
     const { unique } = dedupeCount(incoming);
     const present = new Set(agendaItems.map((item) => item.id));
     const successIds = new Set((base.sucessosEventos || []).map((s) => s.id));
     for (const row of unique) {
-      if (present.has(row.id) || !successIds.has(row.id)) continue;
-      agendaItems.push(mergeItem(undefined, row));
-      present.add(row.id);
-      revived += 1;
+      if (kind === "insucessos") {
+        const motivo = row.motivoInsucesso?.trim() || "";
+        if (motivo) {
+          motivosInsucessoPorId[row.id] = motivo;
+          motivosGravados += 1;
+        } else {
+          delete motivosInsucessoPorId[row.id];
+        }
+        if (present.has(row.id) || !successIds.has(row.id)) continue;
+        agendaItems.push(mergeItem(undefined, row));
+        present.add(row.id);
+        revived += 1;
+      } else if (row.status && row.status !== "Insucesso") {
+        delete motivosInsucessoPorId[row.id];
+      }
     }
   }
 
@@ -782,6 +813,11 @@ export function applySchedulingImport(
       ...(revived > 0
         ? [`${revived} sucessos passaram a insucesso e entraram na agenda`]
         : []),
+      ...(kind === "insucessos"
+        ? [
+            `${motivosGravados} motivos de insucesso guardados, inclusive dos IDs que não estão na agenda`,
+          ]
+        : []),
       ...leadNote,
       ...notes,
     ],
@@ -795,6 +831,7 @@ export function applySchedulingImport(
       realizados: fromLeads.realizados,
       sucessosEventos: base.sucessosEventos,
       leadsCampanha: base.leadsCampanha,
+      motivosInsucessoPorId,
     },
     meta
   );

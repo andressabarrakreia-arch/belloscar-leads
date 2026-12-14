@@ -58,7 +58,8 @@ function buildRows(
   campanhas: CampanhaRecord[],
   leads: LeadAtendimentoItem[],
   realizados: RealizadoItem[],
-  agenda: { id: string; motivoInsucesso: string | null }[]
+  agenda: { id: string; motivoInsucesso: string | null }[],
+  motivosPorId: Record<string, string> | undefined
 ): LeadRow[] {
   const leadById = new Map(leads.map((lead) => [lead.id, lead]));
   const realById = new Map(realizados.map((row) => [row.id, row]));
@@ -66,6 +67,8 @@ function buildRows(
   return campanhas.map((row) => {
     const lead = leadById.get(row.id);
     const real = realById.get(row.id);
+    const sucesso = ehSucesso(lead?.status || "", row.dataSucesso);
+    const motivo = motivosPorId?.[row.id]?.trim() || motivoById.get(row.id) || "";
     return {
       id: row.id,
       criadoEm: lead?.data || "",
@@ -78,8 +81,8 @@ function buildRows(
       cliente: real?.cliente?.trim() || "—",
       celular: real?.celular?.trim() || "—",
       veiculoInteresse: lead?.veiculoInteresse?.trim() || real?.veiculoInteresse?.trim() || "—",
-      sucesso: ehSucesso(lead?.status || "", row.dataSucesso),
-      motivoInsucesso: motivoById.get(row.id) || "—",
+      sucesso,
+      motivoInsucesso: sucesso || !motivo ? "—" : motivo,
     };
   });
 }
@@ -117,7 +120,8 @@ export function LeadsAgencia() {
         rows,
         dataset?.leadsAtendimentos || [],
         dataset?.realizados || [],
-        dataset?.items || []
+        dataset?.items || [],
+        dataset?.motivosInsucessoPorId
       ),
     [rows, dataset]
   );
