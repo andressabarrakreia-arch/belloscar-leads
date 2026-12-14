@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:59:21.872Z",
+  "updatedAt": "2026-12-14T14:01:18.557Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
@@ -1733,13 +1733,57 @@
       "agencia": "A&G",
       "campanha": "VENDA SEU CARRO"
     },
+    "10405448": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10405686": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10406750": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10406923": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10407503": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10407897": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10409433": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10409787": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10409796": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10410149": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES A200"
+    },
+    "10410170": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
     "10410366": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10410387": {
+      "agencia": "A&G",
+      "campanha": "RAV4 VERMELHA HIBRIDA"
     },
     "10410428": {
       "agencia": "A&G",
@@ -1752,6 +1796,10 @@
     "10410972": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10411678": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
     },
     "10412796": {
       "agencia": "A&G",
