@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:08:53.417Z",
+  "updatedAt": "2026-12-15T00:15:35.558Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
@@ -1952,6 +1952,30 @@
     "10430737": {
       "agencia": "NEXHOR",
       "campanha": "VENDA SEU CARRO"
+    },
+    "10430928": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10430993": {
+      "agencia": "NEXHOR",
+      "campanha": "TRACKER PRETA"
+    },
+    "10431363": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10431374": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10434080": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
+    "10434383": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
     }
   }
 }
