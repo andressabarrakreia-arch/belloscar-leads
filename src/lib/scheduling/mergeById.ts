@@ -1,3 +1,4 @@
+import { chavesTelefone, idsDuplicadosPorTelefone } from "../campanhas/dedupeTelefone";
 import { canalFromSdr, statusDescartado, statusForaDoAtendimento, statusPendente } from "./normalize";
 import { isoToMonthKey, isoToPeriodKey } from "./dates";
 import type {
@@ -73,6 +74,7 @@ function leadDoRecebido(row: ParsedSchedulingRow, prev?: LeadAtendimentoItem): L
     veiculoInteresse: row.veiculoInteresse?.trim() || prev?.veiculoInteresse || undefined,
     cliente: row.cliente?.trim() || prev?.cliente || undefined,
     celular: row.celular?.trim() || prev?.celular || undefined,
+    telefone: row.telefone?.trim() || prev?.telefone || undefined,
   };
 }
 
@@ -810,13 +812,13 @@ export function applySchedulingImport(
     kind === "leads"
       ? mergeLeadsAtendimentos(base.leadsAtendimentos || [], incoming)
       : base.leadsAtendimentos || [];
-  const leadsAtendimentos =
+  let leadsAtendimentos =
     kind === "agendamentos"
       ? atualizarStatusDosLeads(leadsMesclados, incoming)
       : kind === "insucessos"
         ? atualizarStatusDosLeads(leadsMesclados, incoming, "Insucesso")
         : leadsMesclados;
-  const leadsPendentes =
+  let leadsPendentes =
     kind === "leads"
       ? mergeLeadsPendentes(base.leadsPendentes || [], incoming, leadsMesclados)
       : semPendentesResolvidos(
@@ -830,6 +832,7 @@ export function applySchedulingImport(
       ? atendimentosFromLeads(base.realizados || [], incoming)
       : { realizados: base.realizados || [], added: 0, visitsUpdated: 0 };
 
+  let duplicadosTelefone = 0;
   if (kind === "leads") {
     const visitaById = new Map(
       dedupeCount(incoming).unique.map((row) => [row.id, Boolean(row.teveVisita)])
@@ -837,6 +840,25 @@ export function applySchedulingImport(
     agendaItems = agendaItems.map((item) =>
       visitaById.has(item.id) ? { ...item, teveVisita: visitaById.get(item.id)! } : item
     );
+    const extras = new Map<string, string[]>();
+    for (const realizado of fromLeads.realizados) {
+      const chaves = chavesTelefone(realizado.celular);
+      if (chaves.length) extras.set(realizado.id, chaves);
+    }
+    const remover = idsDuplicadosPorTelefone(
+      [...leadsAtendimentos, ...leadsPendentes].map((lead) => ({
+        id: lead.id,
+        criadoEm: lead.hora ? `${lead.data}T${lead.hora}` : lead.data,
+        responsavel: lead.sdr || "",
+        status: lead.status || "",
+        telefones: chavesTelefone(lead.celular, lead.telefone, extras.get(lead.id)),
+      }))
+    );
+    if (remover.size) {
+      duplicadosTelefone = remover.size;
+      leadsAtendimentos = leadsAtendimentos.filter((lead) => !remover.has(lead.id));
+      leadsPendentes = leadsPendentes.filter((lead) => !remover.has(lead.id));
+    }
   }
 
   const leadNote =
@@ -850,6 +872,11 @@ export function applySchedulingImport(
             ? `${fromLeads.visitsUpdated} visitas atualizadas pela Data Visita dos recebidos (regra da Pré-Vendas).`
             : "Nenhuma visita nova/alterada pela Data Visita dos recebidos.",
           "Após o import, origem/tipo são recruzados por ID em REALIZADOS/agenda/SUCESSOS",
+          ...(duplicadosTelefone > 0
+            ? [
+                `${duplicadosTelefone} leads posteriores com o mesmo telefone ficaram de fora (mantidos só com outro atendente ou status Sucesso/Visita).`,
+              ]
+            : []),
         ]
       : [];
 

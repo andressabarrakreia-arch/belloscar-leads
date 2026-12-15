@@ -66,6 +66,7 @@ export type LeadAtendimentoItem = {
   veiculoInteresse?: string;
   cliente?: string;
   celular?: string;
+  telefone?: string;
 };
 
 /**

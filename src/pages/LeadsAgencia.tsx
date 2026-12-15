@@ -18,6 +18,7 @@ import { formatMonthLabel } from "../lib/campanhas/analytics";
 import { getStoredToken, publishJsonToGitHub } from "../lib/githubPublish";
 import type { CampanhaRecord } from "../lib/campanhas/analytics";
 import { statusPendente } from "../lib/scheduling/normalize";
+import { chavesTelefone, idsDuplicadosPorTelefone } from "../lib/campanhas/dedupeTelefone";
 import { metaTokensInOrigem } from "../lib/campanhas/metaOrigem";
 import type { LeadAtendimentoItem, RealizadoItem } from "../lib/scheduling/types";
 
@@ -32,6 +33,7 @@ type LeadRow = {
   tipoProposta: string;
   cliente: string;
   celular: string;
+  telefones: string[];
   veiculoInteresse: string;
   sucesso: boolean;
   motivoInsucesso: string;
@@ -106,6 +108,7 @@ function isoCriado(data: string, hora: string): string {
 }
 const HORARIOS_URL = `${import.meta.env.BASE_URL}data/leads-horarios.json`;
 const PENDENTES_URL = `${import.meta.env.BASE_URL}data/leads-pendentes.json`;
+const TELEFONES_URL = `${import.meta.env.BASE_URL}data/leads-telefones.json`;
 
 const PERIODOS = [
   { nome: "Madrugada", de: 0, ate: 5 },
@@ -186,7 +189,8 @@ function buildRows(
   realizados: RealizadoItem[],
   agenda: { id: string; motivoInsucesso: string | null }[],
   motivosPorId: Record<string, string> | undefined,
-  criados: Record<string, CriadoPlanilha>
+  criados: Record<string, CriadoPlanilha>,
+  telefonesPorId: Record<string, string[]>
 ): LeadRow[] {
   const leadById = new Map(leads.map((lead) => [lead.id, lead]));
   const realById = new Map(realizados.map((row) => [row.id, row]));
@@ -206,8 +210,9 @@ function buildRows(
       dataVisita: row.dataVisita,
       origem: row.origem,
       tipoProposta: String(row.tipoProposta || "—"),
-      cliente: real?.cliente?.trim() || "—",
-      celular: real?.celular?.trim() || "—",
+      cliente: real?.cliente?.trim() || lead?.cliente?.trim() || "—",
+      celular: real?.celular?.trim() || lead?.celular?.trim() || "—",
+      telefones: chavesTelefone(real?.celular, lead?.celular, lead?.telefone, telefonesPorId[row.id]),
       veiculoInteresse: lead?.veiculoInteresse?.trim() || real?.veiculoInteresse?.trim() || "—",
       sucesso,
       motivoInsucesso: sucesso || !motivo ? "—" : motivo,
@@ -219,6 +224,7 @@ function buildRows(
 function rowsDePendentes(
   pendentes: LeadAtendimentoItem[],
   criados: Record<string, CriadoPlanilha>,
+  telefonesPorId: Record<string, string[]>,
   jaListados: Set<string>
 ): LeadRow[] {
   const vistos = new Set<string>();
@@ -240,6 +246,7 @@ function rowsDePendentes(
       tipoProposta: String(lead.tipoProposta || "—"),
       cliente: lead.cliente?.trim() || "—",
       celular: lead.celular?.trim() || "—",
+      telefones: chavesTelefone(lead.celular, lead.telefone, telefonesPorId[lead.id]),
       veiculoInteresse: lead.veiculoInteresse?.trim() || "—",
       sucesso: false,
       motivoInsucesso: "—",
@@ -254,6 +261,7 @@ export function LeadsAgencia() {
   const [draft, setDraft] = useState<Record<string, AgenciaNota>>({});
   const [criados, setCriados] = useState<Record<string, CriadoPlanilha>>({});
   const [pendentesArquivo, setPendentesArquivo] = useState<LeadAtendimentoItem[]>([]);
+  const [telefonesPorId, setTelefonesPorId] = useState<Record<string, string[]>>({});
   const [notesReady, setNotesReady] = useState(false);
   const mesVigente = currentMonthRange();
   const [from, setFrom] = useState(mesVigente.from);
@@ -295,6 +303,21 @@ export function LeadsAgencia() {
 
   useEffect(() => {
     let cancelled = false;
+    fetch(TELEFONES_URL, { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : { byId: {} }))
+      .then((file: { byId?: Record<string, string[]> }) => {
+        if (!cancelled) setTelefonesPorId(file?.byId || {});
+      })
+      .catch(() => {
+        if (!cancelled) setTelefonesPorId({});
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
     fetch(PENDENTES_URL, { cache: "no-store" })
       .then((res) => (res.ok ? res.json() : { items: [] }))
       .then((file: { items?: LeadAtendimentoItem[] }) => {
@@ -315,14 +338,30 @@ export function LeadsAgencia() {
       dataset?.realizados || [],
       dataset?.items || [],
       dataset?.motivosInsucessoPorId,
-      criados
+      criados,
+      telefonesPorId
     );
     const ids = new Set(base.map((row) => row.id));
-    return [
+    const linhas = [
       ...base,
-      ...rowsDePendentes([...(dataset?.leadsPendentes || []), ...pendentesArquivo], criados, ids),
+      ...rowsDePendentes(
+        [...(dataset?.leadsPendentes || []), ...pendentesArquivo],
+        criados,
+        telefonesPorId,
+        ids
+      ),
     ];
-  }, [rows, dataset, criados, pendentesArquivo]);
+    const remover = idsDuplicadosPorTelefone(
+      linhas.map((row) => ({
+        id: row.id,
+        criadoEm: row.criadoEm,
+        responsavel: row.responsavel,
+        status: row.sucesso ? "Sucesso" : row.status,
+        telefones: row.telefones,
+      }))
+    );
+    return remover.size ? linhas.filter((row) => !remover.has(row.id)) : linhas;
+  }, [rows, dataset, criados, pendentesArquivo, telefonesPorId]);
 
   const campanhasOpcoes = useMemo(() => {
     const nomes = new Set<string>();
@@ -564,7 +603,9 @@ export function LeadsAgencia() {
               Entram os atendimentos cuja origem no LEADS GERAL é <strong>Facebook Ads</strong> ou{" "}
               <strong>Instagram Ads</strong>. Pendente aparece nesta lista com status Pendente e não entra
               no resumo nem nas outras abas. Descartado continua de fora. Agência, Campanha e Observação
-              são publicadas com o token da Gestão.
+              são publicadas com o token da Gestão. O mesmo celular ou telefone fica com o lead que chegou
+              primeiro. O mais novo só permanece se o responsável estiver preenchido e não for Andressa
+              Karoline Barra Kreia, ou se o status for Sucesso ou Visita.
               O status acompanha a coluna Status da planilha mais recente enviada na Gestão.
             </InfoTip>
           </h2>

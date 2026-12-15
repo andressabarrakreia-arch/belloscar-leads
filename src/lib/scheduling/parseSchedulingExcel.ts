@@ -28,6 +28,7 @@ export type ParsedSchedulingRow = Partial<AgendamentoItem> & {
   veiculoInteresse?: string;
   /** Criado em com relógio, HH:mm. */
   horaCriado?: string;
+  telefone?: string;
 };
 
 const AGENDAMENTOS_ALIASES: Record<string, string> = {
@@ -76,6 +77,7 @@ const LEADS_ALIASES: Record<string, string> = {
   "tipo proposta": "tipoProposta",
   cliente: "cliente",
   celular: "celular",
+  telefone: "telefone",
   "e-mail": "email",
   email: "email",
 };
@@ -461,6 +463,7 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
       motivoInsucesso: null,
       cliente: String(cell(row, headers.cliente) ?? "").trim() || undefined,
       celular: String(cell(row, headers.celular) ?? "").trim() || undefined,
+      telefone: String(cell(row, headers.telefone) ?? "").trim() || undefined,
       email: String(cell(row, headers.email) ?? "").trim() || undefined,
       veiculoInteresse: String(cell(row, headers.veiculoInteresse) ?? "").trim() || undefined,
     });
