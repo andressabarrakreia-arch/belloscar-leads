@@ -1,2001 +1,2500 @@
 {
-  "updatedAt": "2026-12-15T00:19:06.853Z",
+  "updatedAt": "2026-12-15T00:28:59.027Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
-      "campanha": "BENTLEY"
+      "campanha": "BENTLEY",
+      "observacao": ""
     },
     "10268468": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10269460": {
       "agencia": "NEXHOR",
-      "campanha": "HB20 DOURADO"
+      "campanha": "HB20 DOURADO",
+      "observacao": ""
     },
     "10269622": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10269655": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10269789": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10270003": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10270088": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10270362": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10270388": {
       "agencia": "A&G",
-      "campanha": "BENTLEY"
+      "campanha": "BENTLEY",
+      "observacao": ""
     },
     "10270460": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10270514": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10270586": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10270689": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10271745": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10272122": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10272419": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10272610": {
       "agencia": "A&G",
-      "campanha": "VOLVO VERMELHA"
+      "campanha": "VOLVO VERMELHA",
+      "observacao": ""
     },
     "10273106": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10273227": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10273394": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10273650": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10274010": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10274150": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10274313": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10274509": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10275223": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10275472": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10275534": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10275616": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10275869": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10275893": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10276109": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES CLA 200"
+      "campanha": "MERCEDES CLA 200",
+      "observacao": ""
     },
     "10276227": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10276676": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10277123": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10277427": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10278590": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10278882": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO PASSAT"
     },
     "10278977": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10279107": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10279985": {
       "agencia": "A&G",
-      "campanha": "HRV AZUL"
+      "campanha": "HRV AZUL",
+      "observacao": ""
     },
     "10280138": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10280480": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10280526": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10280658": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10281327": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10281929": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10282234": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10282491": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10282584": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10282879": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10282915": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10283331": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10283466": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10283471": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10283673": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10284668": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10284935": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10284938": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10285318": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10285861": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10286071": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10286716": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10286770": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10287003": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10287267": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10287422": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10287495": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10287514": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10287877": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10288047": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10288136": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10288138": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10288389": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10288715": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10288810": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10289553": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10289578": {
       "agencia": "A&G",
-      "campanha": "JIMNY"
+      "campanha": "JIMNY",
+      "observacao": ""
     },
     "10289880": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10290087": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10290693": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10290901": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10291001": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10291097": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10291493": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10291507": {
       "agencia": "NEXHOR",
-      "campanha": "HRV PRATA"
+      "campanha": "HRV PRATA",
+      "observacao": ""
     },
     "10291634": {
       "agencia": "NEXHOR",
-      "campanha": "HB20 DOURADO"
+      "campanha": "HB20 DOURADO",
+      "observacao": ""
     },
     "10291756": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10291836": {
       "agencia": "NEXHOR",
-      "campanha": "HRV PRATA"
+      "campanha": "HRV PRATA",
+      "observacao": ""
     },
     "10292575": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10292885": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10292918": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10293537": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10293589": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10293692": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10293733": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10294100": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10294359": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10294448": {
       "agencia": "NEXHOR",
-      "campanha": "HRV PRATA"
+      "campanha": "HRV PRATA",
+      "observacao": ""
     },
     "10295003": {
       "agencia": "NEXHOR",
-      "campanha": "RENEGADE PRATA"
+      "campanha": "RENEGADE PRATA",
+      "observacao": ""
     },
     "10295106": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10296257": {
       "agencia": "NEXHOR",
-      "campanha": "RENEGADE PRETA"
+      "campanha": "RENEGADE PRETA",
+      "observacao": ""
     },
     "10296677": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10296701": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10297623": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10297637": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10297744": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10297785": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10298075": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10298413": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10298442": {
       "agencia": "",
-      "campanha": "INDEFINIDO/OFERTA SERVIÇO"
+      "campanha": "INDEFINIDO/OFERTA SERVIÇO",
+      "observacao": ""
     },
     "10298480": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10298497": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10298533": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10298550": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10298569": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10298694": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10298709": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10298782": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO STRADA"
     },
     "10298819": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10298877": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10299191": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10299386": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10299402": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10299426": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10299484": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10299489": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10299626": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10299640": {
       "agencia": "NEXHOR",
-      "campanha": "CIVIC CINZA"
+      "campanha": "CIVIC CINZA",
+      "observacao": ""
     },
     "10300256": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10300297": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10300930": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10300972": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10300976": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10302523": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10302683": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10303346": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10303567": {
       "agencia": "A&G",
-      "campanha": "NIVUS PRETO"
+      "campanha": "NIVUS PRETO",
+      "observacao": "AVALIAÇÃO FLUENCE, CARRO DE EMPRESA"
     },
     "10303851": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10303871": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10304320": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10304577": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10304579": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10305163": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10306093": {
       "agencia": "NEXHOR",
-      "campanha": "RENEGADE PRETA"
+      "campanha": "RENEGADE PRETA",
+      "observacao": ""
     },
     "10306273": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10306623": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10306692": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10306996": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10307110": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10307220": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10307260": {
       "agencia": "A&G",
-      "campanha": "BENTLEY"
+      "campanha": "BENTLEY",
+      "observacao": ""
     },
     "10307321": {
       "agencia": "NEXHOR",
-      "campanha": "RENEGADE PRATA"
+      "campanha": "RENEGADE PRATA",
+      "observacao": ""
     },
     "10307747": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10308295": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "CONSIGNAÇÃO CRV"
     },
     "10309229": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10309512": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10309757": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10309822": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10309852": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10309971": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10310619": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10311765": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10312103": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10312310": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10313334": {
       "agencia": "NEXHOR",
-      "campanha": "HRV PRATA"
+      "campanha": "HRV PRATA",
+      "observacao": ""
     },
     "10313410": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10313508": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10313568": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10313676": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10314203": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10314541": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10314587": {
       "agencia": "",
-      "campanha": "INDEFINIDO/VIDEO ALEATORIO"
+      "campanha": "INDEFINIDO/VIDEO ALEATORIO",
+      "observacao": ""
     },
     "10314682": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10314771": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO COROLLA"
     },
     "10314786": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10314904": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10314980": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10315044": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10315640": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10316097": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10316150": {
       "agencia": "A&G",
-      "campanha": "TRACKER PRETA"
+      "campanha": "TRACKER PRETA",
+      "observacao": ""
     },
     "10316735": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10316982": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10317146": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10317855": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10318277": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10318654": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10319109": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10320089": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10321181": {
       "agencia": "NEXHOR",
-      "campanha": "YARIS"
+      "campanha": "YARIS",
+      "observacao": ""
     },
     "10321236": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10321503": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10322770": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10322884": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10324291": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10324309": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10324769": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10325125": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10325197": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO CRETA"
     },
     "10325365": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10325721": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10326256": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10326484": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10326798": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10327536": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10327751": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10328784": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10328904": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10329060": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10330144": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10330320": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10330771": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10330995": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10331299": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10331729": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10331745": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10331960": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10332053": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10332406": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10332655": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10333587": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10334843": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10334889": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10335384": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10335730": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10336149": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10336362": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10336754": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10336950": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10337417": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10337854": {
       "agencia": "A&G",
-      "campanha": "FUSION PRATA"
+      "campanha": "FUSION PRATA",
+      "observacao": ""
     },
     "10338155": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10338193": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10338853": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10339839": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10340008": {
       "agencia": "A&G",
-      "campanha": "VELAR"
+      "campanha": "VELAR",
+      "observacao": ""
     },
     "10340507": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10340735": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10340750": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10340936": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10341279": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10341806": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10341851": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10341984": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10342012": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10342202": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10342251": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRATA"
+      "campanha": "TRACKER PRATA",
+      "observacao": ""
     },
     "10342331": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10343145": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO VERSA, PAGAMOS 40 MA COMPRA, QUER 42.500"
     },
     "10343230": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10343252": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10343280": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10343412": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10343428": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10343641": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10344441": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRATA"
+      "campanha": "TRACKER PRATA",
+      "observacao": ""
     },
     "10345221": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10345224": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10345418": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10346003": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10346147": {
       "agencia": "NEXHOR",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10346361": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10346373": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10346618": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10346734": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRATA"
+      "campanha": "TRACKER PRATA",
+      "observacao": ""
     },
     "10346803": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10346863": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10347063": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "CONSIGNAÇÃO RENEGADE"
     },
     "10347089": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10347132": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10347196": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10347312": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10347353": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10347698": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10347740": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10347976": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10347992": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10348441": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10348580": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10348590": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10348684": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10348947": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRATA"
+      "campanha": "TRACKER PRATA",
+      "observacao": ""
     },
     "10349075": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10349303": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10349331": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10349335": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10349657": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRATA"
+      "campanha": "TRACKER PRATA",
+      "observacao": ""
     },
     "10349827": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10350572": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10350600": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10350732": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10351136": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10351373": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10351725": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10351902": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10351942": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10352117": {
       "agencia": "NEXHOR",
-      "campanha": "YARIS"
+      "campanha": "YARIS",
+      "observacao": ""
     },
     "10352146": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10352195": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10352240": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10352564": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10352618": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10352635": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10352722": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10352725": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10352910": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10353339": {
       "agencia": "A&G",
-      "campanha": "VOLVO VERMELHA"
+      "campanha": "VOLVO VERMELHA",
+      "observacao": ""
     },
     "10353378": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10353699": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10353947": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10354202": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10354375": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10354587": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10354646": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10354742": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10354746": {
       "agencia": "A&G",
-      "campanha": "MERCEDES CLA200"
+      "campanha": "MERCEDES CLA200",
+      "observacao": ""
     },
     "10354819": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10355769": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10355775": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10356018": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10356624": {
       "agencia": "A&G",
-      "campanha": "HRV AZUL"
+      "campanha": "HRV AZUL",
+      "observacao": ""
     },
     "10356653": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10356819": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10356826": {
       "agencia": "NEXHOR",
-      "campanha": "RENEGADE PRATA"
+      "campanha": "RENEGADE PRATA",
+      "observacao": ""
     },
     "10356965": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10357891": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10357973": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10360231": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10360642": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10360750": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10361137": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10361934": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10361981": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10362300": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10362382": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10362458": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10362682": {
       "agencia": "A&G",
-      "campanha": "T-CROSS PRETA"
+      "campanha": "T-CROSS PRETA",
+      "observacao": ""
     },
     "10362830": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10364304": {
       "agencia": "A&G",
-      "campanha": "TRACKER PRETA"
+      "campanha": "TRACKER PRETA",
+      "observacao": ""
     },
     "10364614": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10365720": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10365774": {
       "agencia": "NEXHOR",
-      "campanha": "RENEGADE PRATA"
+      "campanha": "RENEGADE PRATA",
+      "observacao": ""
     },
     "10365823": {
       "agencia": "A&G",
-      "campanha": "T-CROSS PRETA"
+      "campanha": "T-CROSS PRETA",
+      "observacao": ""
     },
     "10366479": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10366669": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRATA"
+      "campanha": "TRACKER PRATA",
+      "observacao": ""
     },
     "10366776": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10367083": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10367300": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10367622": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10367761": {
       "agencia": "NEXHOR",
-      "campanha": "ASX PRATA"
+      "campanha": "ASX PRATA",
+      "observacao": ""
     },
     "10367794": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10368502": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10368929": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10369329": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10369364": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES A200"
+      "campanha": "MERCEDES A200",
+      "observacao": ""
     },
     "10369946": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10369975": {
       "agencia": "NEXHOR",
-      "campanha": "ELÉTRICOS E HÍBRIDOS"
+      "campanha": "ELÉTRICOS E HÍBRIDOS",
+      "observacao": ""
     },
     "10369981": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO FUSION, PAGAMOS 35, DIZ TER 50 EM OUTRA LOJA"
     },
     "10370060": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10371254": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10372489": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10373099": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10373509": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10374031": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10374158": {
       "agencia": "NEXHOR",
-      "campanha": "C4 CACTUS BRANCO"
+      "campanha": "C4 CACTUS BRANCO",
+      "observacao": ""
     },
     "10374445": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRETA"
+      "campanha": "TRACKER PRETA",
+      "observacao": ""
     },
     "10374751": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10375422": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10375965": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRETA"
+      "campanha": "TRACKER PRETA",
+      "observacao": ""
     },
     "10376762": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10377521": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10377546": {
       "agencia": "",
-      "campanha": "INDEFINIDO/VIDEO ALEATORIO"
+      "campanha": "INDEFINIDO/VIDEO ALEATORIO",
+      "observacao": ""
     },
     "10378047": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10378274": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10379467": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10379477": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10381243": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10381714": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10384310": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10384399": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10386912": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10388243": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER CINZA"
+      "campanha": "TRACKER CINZA",
+      "observacao": ""
     },
     "10388415": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10388505": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10389029": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10389079": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10389147": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10389201": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10389838": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10390374": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10390585": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10391247": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10391689": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10391776": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10391853": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10392085": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES CLA 200"
+      "campanha": "MERCEDES CLA 200",
+      "observacao": ""
     },
     "10392106": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10392370": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10392942": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10393607": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10394313": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10394542": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10396184": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10396250": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10397021": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10397715": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10397781": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10397862": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10399071": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10399080": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10399082": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10399236": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10399627": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10400070": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10400578": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES A200"
+      "campanha": "MERCEDES A200",
+      "observacao": ""
     },
     "10400598": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10400788": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10400858": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10401041": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10401197": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10401309": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10401683": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10401903": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10402249": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES A200"
+      "campanha": "MERCEDES A200",
+      "observacao": ""
     },
     "10402713": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10402714": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10403809": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES A200"
+      "campanha": "MERCEDES A200",
+      "observacao": ""
     },
     "10403990": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO VIRTUS"
     },
     "10404150": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10405044": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10405217": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10405448": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10405686": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10406750": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10406923": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10407503": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10407897": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10409433": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10409787": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10409796": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10410149": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES A200"
+      "campanha": "MERCEDES A200",
+      "observacao": ""
     },
     "10410170": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10410366": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10410387": {
       "agencia": "A&G",
-      "campanha": "RAV4 VERMELHA HIBRIDA"
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
     },
     "10410428": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10410832": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10410972": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10411678": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10412578": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10412767": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10412796": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10412913": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10413169": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10414009": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10414138": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10414312": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10415268": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10415927": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10415929": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10416235": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10416587": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10417545": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10417605": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10417908": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10417921": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10418890": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "AVALIAÇÃO PAJERO"
     },
     "10418907": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10418916": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10419188": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10419221": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10419231": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10420270": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10420612": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10420960": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10421357": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10422058": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10422969": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10423179": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10424164": {
       "agencia": "A&G",
-      "campanha": "REFINANCIAMENTO"
+      "campanha": "REFINANCIAMENTO",
+      "observacao": ""
     },
     "10426546": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10427905": {
       "agencia": "A&G",
-      "campanha": "BENTLEY"
+      "campanha": "BENTLEY",
+      "observacao": ""
     },
     "10428922": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10429990": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10430018": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10430061": {
       "agencia": "NEXHOR",
-      "campanha": "MERCEDES A200"
+      "campanha": "MERCEDES A200",
+      "observacao": ""
     },
     "10430737": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10430928": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10430993": {
       "agencia": "NEXHOR",
-      "campanha": "TRACKER PRETA"
+      "campanha": "TRACKER PRETA",
+      "observacao": ""
     },
     "10431363": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10431374": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10434080": {
       "agencia": "A&G",
-      "campanha": "COMPRE SEU CARRO"
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": ""
     },
     "10434383": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10435756": {
       "agencia": "NEXHOR",
-      "campanha": "ASX"
+      "campanha": "ASX",
+      "observacao": ""
     },
     "10436355": {
       "agencia": "NEXHOR",
-      "campanha": "DOLPHIN MINI"
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
     },
     "10436454": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     },
     "10437838": {
       "agencia": "NEXHOR",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "VIDEO ALEATÓRIO"
     },
     "10438200": {
       "agencia": "A&G",
-      "campanha": "VENDA SEU CARRO"
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
     }
   }
 }
