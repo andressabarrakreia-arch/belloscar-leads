@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:15:35.558Z",
+  "updatedAt": "2026-12-15T00:19:06.853Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
@@ -1976,6 +1976,26 @@
     "10434383": {
       "agencia": "NEXHOR",
       "campanha": "ASX"
+    },
+    "10435756": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10436355": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10436454": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10437838": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10438200": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
     }
   }
 }
