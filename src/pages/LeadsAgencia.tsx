@@ -176,6 +176,7 @@ export function LeadsAgencia() {
       [id]: {
         agencia: current[id]?.agencia || "",
         campanha: current[id]?.campanha || "",
+        observacao: current[id]?.observacao || "",
         [field]: value,
       },
     }));
@@ -276,6 +277,22 @@ export function LeadsAgencia() {
         ),
       },
       {
+        key: "observacao",
+        label: "Observação",
+        sortValue: (row) => draft[row.id]?.observacao || "",
+        render: (row) => (
+          <input
+            className="agencia-input"
+            aria-label={`Observação do ID ${row.id}`}
+            value={draft[row.id]?.observacao || ""}
+            disabled={!notesReady || busy}
+            onClick={(event) => event.stopPropagation()}
+            onMouseDown={(event) => event.stopPropagation()}
+            onChange={(event) => edit(row.id, "observacao", event.target.value)}
+          />
+        ),
+      },
+      {
         key: "motivoInsucesso",
         label: "Motivo do insucesso",
         sortValue: (row) => row.motivoInsucesso,
@@ -304,7 +321,8 @@ export function LeadsAgencia() {
             Leads por agência
             <InfoTip>
               Entram os atendimentos cuja origem no LEADS GERAL é <strong>Facebook Ads</strong> ou{" "}
-              <strong>Instagram Ads</strong>. Agência e Campanha são publicadas com o token da Gestão.
+              <strong>Instagram Ads</strong>. Agência, Campanha e Observação são publicadas com o token da
+              Gestão.
               O status acompanha a coluna Status da planilha mais recente enviada na Gestão.
             </InfoTip>
           </h2>

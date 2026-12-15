@@ -5,6 +5,7 @@ export type AgenciaNome = (typeof AGENCIAS)[number];
 export type AgenciaNota = {
   agencia: string;
   campanha: string;
+  observacao: string;
 };
 
 /** Anotações de agência e campanha, publicadas à parte da base de agendamentos. */
@@ -36,8 +37,9 @@ export function normalizeAgenciaNotas(raw: unknown): AgenciaNotasFile {
     if (!id || !nota || typeof nota !== "object") continue;
     const agencia = String((nota as AgenciaNota).agencia ?? "").trim();
     const campanha = String((nota as AgenciaNota).campanha ?? "").trim();
-    if (!agencia && !campanha) continue;
-    byId[id] = { agencia, campanha };
+    const observacao = String((nota as AgenciaNota).observacao ?? "").trim();
+    if (!agencia && !campanha && !observacao) continue;
+    byId[id] = { agencia, campanha, observacao };
   }
   return {
     updatedAt: typeof file.updatedAt === "string" ? file.updatedAt : "",

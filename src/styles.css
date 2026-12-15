@@ -1835,7 +1835,9 @@ th {
 .table-scroll--agencia th:nth-child(7),
 .table-scroll--agencia td:nth-child(7),
 .table-scroll--agencia th:nth-child(8),
-.table-scroll--agencia td:nth-child(8) {
+.table-scroll--agencia td:nth-child(8),
+.table-scroll--agencia th:nth-child(9),
+.table-scroll--agencia td:nth-child(9) {
   min-width: var(--col-fill);
 }
 
