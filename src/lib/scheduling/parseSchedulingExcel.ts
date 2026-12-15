@@ -1,5 +1,5 @@
 import * as XLSX from "xlsx";
-import { isoToMonthKey, isoToPeriodKey, toIsoDate } from "./dates";
+import { horaExplicita, isoToMonthKey, isoToPeriodKey, toIsoDate } from "./dates";
 import {
   canalFromSdr,
   isVisitFlag,
@@ -26,6 +26,8 @@ export type ParsedSchedulingRow = Partial<AgendamentoItem> & {
   statusTexto?: string;
   /** Coluna "veiculo interesse". */
   veiculoInteresse?: string;
+  /** Criado em com relógio, HH:mm. */
+  horaCriado?: string;
 };
 
 const AGENDAMENTOS_ALIASES: Record<string, string> = {
@@ -434,7 +436,8 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
     }
 
     // leads / recebidos — origem + Visita / Data Visita (contagem de visitas na Pré-Vendas)
-    const dataAgendamento = toIsoDate(cell(row, headers.dataAgendamento));
+    const criadoEm = cell(row, headers.dataAgendamento);
+    const dataAgendamento = toIsoDate(criadoEm);
     const dataVisita = toIsoDate(cell(row, headers.dataVisita)) || null;
     const sdr = String(cell(row, headers.sdr) ?? "").trim();
     const status = normalizeStatus(cell(row, headers.status));
@@ -446,6 +449,7 @@ export function parseSchedulingArrayBuffer(buffer: ArrayBuffer): {
       kind,
       dataAgendamento: dataAgendamento || undefined,
       dataAtendido: dataAgendamento || undefined,
+      horaCriado: horaExplicita(criadoEm) || undefined,
       dataVisita,
       sdr: sdr || undefined,
       statusTexto: String(cell(row, headers.status) ?? "").trim(),

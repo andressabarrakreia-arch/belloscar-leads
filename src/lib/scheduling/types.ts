@@ -55,6 +55,8 @@ export type LeadAtendimentoItem = {
   id: string;
   /** Data do lead (criado em), ISO YYYY-MM-DD */
   data: string;
+  /** Hora de Criado em, HH:mm, quando a planilha traz o relógio. */
+  hora?: string;
   sdr: string;
   origem: string;
   tipoProposta: TipoProposta;
@@ -62,6 +64,8 @@ export type LeadAtendimentoItem = {
   status?: string;
   /** Coluna "veiculo interesse" do LEADS GERAL. */
   veiculoInteresse?: string;
+  cliente?: string;
+  celular?: string;
 };
 
 /**
@@ -118,8 +122,8 @@ export type SchedulingDataset = {
   updatedAt: string;
   imports: SchedulingImportMeta[];
   items: AgendamentoItem[];
-  /** LEADS GERAL (enrich); legado para Portais se realizados vazio. */
-  leadsAtendimentos?: LeadAtendimentoItem[];
+  /** LEADS GERAL com status Pendente. Entram só em Leads por Agência. */
+  leadsPendentes?: LeadAtendimentoItem[];
   /** LEADS REALIZADOS — atendimentos e visitas por data própria. */
   realizados?: RealizadoItem[];
   /** Planilha SUCESSOS — sucessos por Finalizado em. */

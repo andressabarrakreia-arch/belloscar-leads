@@ -1,4 +1,4 @@
-import { canalFromSdr, statusForaDoAtendimento } from "./normalize";
+import { canalFromSdr, statusDescartado, statusForaDoAtendimento, statusPendente } from "./normalize";
 import { isoToMonthKey, isoToPeriodKey } from "./dates";
 import type {
   AgendamentoItem,
@@ -33,6 +33,49 @@ function atualizarStatusDosLeads(
   });
 }
 
+function semPendentesResolvidos(
+  pendentes: LeadAtendimentoItem[],
+  incoming: ParsedSchedulingRow[],
+  fallback?: string
+): LeadAtendimentoItem[] {
+  const statusById = new Map<string, string>();
+  for (const row of incoming) {
+    if (!row.id) continue;
+    const status = row.statusTexto?.trim() || fallback || "";
+    if (status) statusById.set(row.id, status);
+  }
+  if (!statusById.size) return pendentes;
+  return pendentes.filter((lead) => {
+    const status = statusById.get(lead.id);
+    if (!status) return true;
+    return statusPendente(status);
+  });
+}
+
+function leadDoRecebido(row: ParsedSchedulingRow, prev?: LeadAtendimentoItem): LeadAtendimentoItem {
+  const sdr = row.sdr?.trim() || prev?.sdr || "(sem SDR)";
+  const origem =
+    row.origem?.trim() && row.origem.trim() !== "Não informado"
+      ? row.origem.trim()
+      : prev?.origem || row.origem?.trim() || "Não informado";
+  const tipoProposta =
+    row.tipoProposta && row.tipoProposta !== "não informado(celulas em branco)"
+      ? row.tipoProposta
+      : prev?.tipoProposta || row.tipoProposta || "não informado(celulas em branco)";
+  return {
+    id: row.id,
+    data: row.dataAgendamento || prev?.data || "1970-01-01",
+    hora: row.horaCriado || prev?.hora,
+    sdr,
+    origem,
+    tipoProposta,
+    status: row.statusTexto?.trim() || prev?.status || "Pendente",
+    veiculoInteresse: row.veiculoInteresse?.trim() || prev?.veiculoInteresse || undefined,
+    cliente: row.cliente?.trim() || prev?.cliente || undefined,
+    celular: row.celular?.trim() || prev?.celular || undefined,
+  };
+}
+
 function mergeLeadsAtendimentos(
   current: LeadAtendimentoItem[],
   incoming: ParsedSchedulingRow[]
@@ -40,30 +83,31 @@ function mergeLeadsAtendimentos(
   const map = new Map(current.map((l) => [l.id, l]));
   for (const row of incoming) {
     if (!row.id) continue;
-    // Pendente / Descartado: não ficam em leadsAtendimentos (não contam atendimento).
-    if (statusForaDoAtendimento(row.statusTexto)) {
+    // Descartado sai da base. Pendente fica em leadsPendentes, não conta atendimento.
+    if (statusDescartado(row.statusTexto) || statusPendente(row.statusTexto)) {
       map.delete(row.id);
       continue;
     }
-    const prev = map.get(row.id);
-    const sdr = row.sdr?.trim() || prev?.sdr || "(sem SDR)";
-    const origem =
-      row.origem?.trim() && row.origem.trim() !== "Não informado"
-        ? row.origem.trim()
-        : prev?.origem || row.origem?.trim() || "Não informado";
-    const tipoProposta =
-      row.tipoProposta && row.tipoProposta !== "não informado(celulas em branco)"
-        ? row.tipoProposta
-        : prev?.tipoProposta || row.tipoProposta || "não informado(celulas em branco)";
-    map.set(row.id, {
-      id: row.id,
-      data: row.dataAgendamento || prev?.data || "1970-01-01",
-      sdr,
-      origem,
-      tipoProposta,
-      status: row.statusTexto?.trim() || prev?.status,
-      veiculoInteresse: row.veiculoInteresse?.trim() || prev?.veiculoInteresse || undefined,
-    });
+    map.set(row.id, leadDoRecebido(row, map.get(row.id)));
+  }
+  return [...map.values()];
+}
+
+/** Pendentes do LEADS GERAL. Saem da lista quando o status deixa de ser Pendente. */
+function mergeLeadsPendentes(
+  current: LeadAtendimentoItem[],
+  incoming: ParsedSchedulingRow[],
+  ativos: LeadAtendimentoItem[]
+): LeadAtendimentoItem[] {
+  const map = new Map(current.map((lead) => [lead.id, lead]));
+  for (const lead of ativos) map.delete(lead.id);
+  for (const row of incoming) {
+    if (!row.id) continue;
+    if (!statusPendente(row.statusTexto)) {
+      map.delete(row.id);
+      continue;
+    }
+    map.set(row.id, leadDoRecebido(row, map.get(row.id)));
   }
   return [...map.values()];
 }
@@ -411,6 +455,7 @@ export function emptySchedulingDataset(): SchedulingDataset {
     imports: [],
     items: [],
     leadsAtendimentos: [],
+    leadsPendentes: [],
     realizados: [],
     sucessosEventos: [],
     leadsCampanha: [],
@@ -430,6 +475,7 @@ export function normalizeSchedulingDataset(dataset: SchedulingDataset): Scheduli
     ...dataset,
     items: semIdsFora(dataset.items),
     leadsAtendimentos: semIdsFora(dataset.leadsAtendimentos),
+    leadsPendentes: semIdsFora(dataset.leadsPendentes),
     realizados: semIdsFora(dataset.realizados),
     sucessosEventos: semIdsFora(dataset.sucessosEventos),
     leadsCampanha: dataset.leadsCampanha ?? [],
@@ -672,6 +718,7 @@ export function applySchedulingImport(
         realizados,
         sucessosEventos: base.sucessosEventos,
         leadsCampanha: base.leadsCampanha,
+        leadsPendentes: semPendentesResolvidos(base.leadsPendentes || [], unique),
         motivosInsucessoPorId: motivosLimpos(base.motivosInsucessoPorId),
       },
       meta
@@ -718,6 +765,7 @@ export function applySchedulingImport(
         realizados: base.realizados,
         sucessosEventos,
         leadsCampanha: base.leadsCampanha,
+        leadsPendentes: semPendentesResolvidos(base.leadsPendentes || [], unique, "Sucesso"),
         motivosInsucessoPorId,
       },
       meta
@@ -768,6 +816,14 @@ export function applySchedulingImport(
       : kind === "insucessos"
         ? atualizarStatusDosLeads(leadsMesclados, incoming, "Insucesso")
         : leadsMesclados;
+  const leadsPendentes =
+    kind === "leads"
+      ? mergeLeadsPendentes(base.leadsPendentes || [], incoming, leadsMesclados)
+      : semPendentesResolvidos(
+          base.leadsPendentes || [],
+          incoming,
+          kind === "insucessos" ? "Insucesso" : undefined
+        );
 
   const fromLeads =
     kind === "leads"
@@ -788,8 +844,8 @@ export function applySchedulingImport(
       ? [
           `LEADS GERAL: ${leadsAtendimentos.length} leads únicos na base`,
           fromLeads.added > 0
-            ? `${fromLeads.added} recebidos sem realizado entraram como atendimento na data de Criado em. Pendente e Descartado não entram.`
-            : "Nenhum recebido novo virou atendimento. Pendente e Descartado não entram.",
+            ? `${fromLeads.added} recebidos sem realizado entraram como atendimento na data de Criado em. Descartado não entra. Pendente fica só em Leads por Agência.`
+            : "Nenhum recebido novo virou atendimento. Descartado não entra. Pendente fica só em Leads por Agência.",
           fromLeads.visitsUpdated > 0
             ? `${fromLeads.visitsUpdated} visitas atualizadas pela Data Visita dos recebidos (regra da Pré-Vendas).`
             : "Nenhuma visita nova/alterada pela Data Visita dos recebidos.",
@@ -831,6 +887,7 @@ export function applySchedulingImport(
       realizados: fromLeads.realizados,
       sucessosEventos: base.sucessosEventos,
       leadsCampanha: base.leadsCampanha,
+      leadsPendentes,
       motivosInsucessoPorId,
     },
     meta

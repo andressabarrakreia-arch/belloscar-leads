@@ -1,4 +1,4 @@
-import { useState, type SVGProps } from "react";
+import { useState, type ReactNode, type SVGProps } from "react";
 import {
   Area,
   AreaChart,
@@ -87,6 +87,10 @@ type Props = {
   showValues?: boolean;
   /** Linha entre cada nome do eixo lateral. */
   rowDividers?: boolean;
+  /** Texto logo abaixo do título. */
+  subtitle?: ReactNode;
+  /** Mostra todos os rótulos do eixo, inclinados. */
+  denseLabels?: boolean;
 };
 
 function SellerDividers() {
@@ -158,6 +162,8 @@ export function SeriesChart({
   leadersFirst = false,
   showValues = false,
   rowDividers = false,
+  subtitle,
+  denseLabels = false,
 }: Props) {
   const [hidden, setHidden] = useState<string[]>([]);
   const visible = series.filter((item) => !hidden.includes(item.key));
@@ -184,7 +190,14 @@ export function SeriesChart({
   const axes = (
     <>
       <CartesianGrid strokeDasharray="3 3" stroke="var(--chart-grid)" vertical={false} />
-      <XAxis dataKey={xKey} tick={{ fontSize: 11, fill: "var(--chart-ink)" }} />
+      <XAxis
+        dataKey={xKey}
+        interval={denseLabels ? 0 : undefined}
+        angle={denseLabels ? -50 : 0}
+        textAnchor={denseLabels ? "end" : "middle"}
+        height={denseLabels ? 52 : 30}
+        tick={{ fontSize: denseLabels ? 10 : 11, fill: "var(--chart-ink)" }}
+      />
       <YAxis tick={{ fontSize: 11, fill: "var(--chart-ink)" }} allowDecimals={false} width={36} />
       <Tooltip contentStyle={chartTooltipStyle} cursor={chartCursor} />
     </>
@@ -196,6 +209,7 @@ export function SeriesChart({
         {title}
         {tip ? <InfoTip>{tip}</InfoTip> : null}
       </h2>
+      {subtitle ? <div className="chart-card__sub">{subtitle}</div> : null}
       <div className="chart-legend" role="group" aria-label="Séries do gráfico">
         {series.map((item) => {
           const off = hidden.includes(item.key);

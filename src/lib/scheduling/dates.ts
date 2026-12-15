@@ -39,6 +39,44 @@ export function parseFlexibleDate(value: unknown): Date | null {
   return null;
 }
 
+function hhmm(hour: number, minute: number): string {
+  return `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`;
+}
+
+/** Hora só quando a célula traz relógio. Data sem horário não vira 00:00. */
+export function horaExplicita(value: unknown): string | null {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    const hour = value.getHours();
+    const minute = value.getMinutes();
+    if (hour === 0 && minute === 0 && value.getSeconds() === 0) return null;
+    return hhmm(hour, minute);
+  }
+
+  if (typeof value === "number" && Number.isFinite(value)) {
+    const fraction = Math.abs(value % 1);
+    if (fraction < 1 / 86400) return null;
+    const totalMinutes = Math.round(fraction * 24 * 60) % (24 * 60);
+    const hour = Math.floor(totalMinutes / 60);
+    const minute = totalMinutes % 60;
+    if (hour === 0 && minute === 0) return null;
+    return hhmm(hour, minute);
+  }
+
+  if (typeof value === "string" && value.trim()) {
+    const raw = value.trim();
+    const clock = raw.match(/(?:^|\s)(\d{1,2}):(\d{2})(?::(\d{2}))?/);
+    const hasDate = /\d{1,2}\/\d{1,2}\/\d{4}|\d{4}-\d{2}-\d{2}/.test(raw);
+    if (!clock || !hasDate) return null;
+    const hour = Number(clock[1]);
+    const minute = Number(clock[2]);
+    if (hour > 23 || minute > 59) return null;
+    if (hour === 0 && minute === 0 && (clock[3] === undefined || clock[3] === "00")) return null;
+    return hhmm(hour, minute);
+  }
+
+  return null;
+}
+
 export function toIsoDate(value: unknown): string | null {
   const d = parseFlexibleDate(value);
   if (!d) return null;

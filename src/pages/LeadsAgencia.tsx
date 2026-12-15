@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ClearFiltersButton, filterActiveClass } from "../components/ClearFiltersButton";
+import { SeriesChart } from "../components/charts/SeriesChart";
+import { CHART_COLORS } from "../components/charts/chartTheme";
 import { InteractiveTable, type TableColumn } from "../components/InteractiveTable";
 import { InfoTip } from "../components/InfoTip";
 import { useCampanhas } from "../hooks/useCampanhas";
@@ -15,6 +17,8 @@ import { currentMonthRange, formatDateRangeLabel } from "../lib/dates";
 import { formatMonthLabel } from "../lib/campanhas/analytics";
 import { getStoredToken, publishJsonToGitHub } from "../lib/githubPublish";
 import type { CampanhaRecord } from "../lib/campanhas/analytics";
+import { statusPendente } from "../lib/scheduling/normalize";
+import { metaTokensInOrigem } from "../lib/campanhas/metaOrigem";
 import type { LeadAtendimentoItem, RealizadoItem } from "../lib/scheduling/types";
 
 type LeadRow = {
@@ -31,13 +35,20 @@ type LeadRow = {
   veiculoInteresse: string;
   sucesso: boolean;
   motivoInsucesso: string;
+  hora: string;
 };
 
 function formatIso(iso: string | null | undefined): string {
   if (!iso || iso.length < 10 || iso.startsWith("1970")) return "—";
   const [year, month, day] = iso.slice(0, 10).split("-");
   if (!year || !month || !day) return "—";
-  return `${day}/${month}/${year}`;
+  const data = `${day}/${month}/${year}`;
+  const hora = iso.length >= 16 ? iso.slice(11, 16) : "";
+  return hora ? `${data} ${hora}` : data;
+}
+
+function diaDoLead(iso: string): string {
+  return iso.slice(0, 10);
 }
 
 function simNao(value: boolean) {
@@ -54,12 +65,128 @@ function ehSucesso(status: string, dataSucesso: string | null): boolean {
   return texto === "sucesso";
 }
 
+type CriadoPlanilha = { data: string; hora: string };
+
+function normalizarCriado(raw: unknown): Record<string, CriadoPlanilha> {
+  const byId =
+    raw && typeof raw === "object" && "byId" in raw
+      ? (raw as { byId?: Record<string, unknown> }).byId || {}
+      : {};
+  const out: Record<string, CriadoPlanilha> = {};
+  for (const [id, value] of Object.entries(byId)) {
+    if (!id || !value) continue;
+    if (typeof value === "string") {
+      const [data, hora] = value.includes("-") ? value.split(" ") : ["", value];
+      out[id] = { data: data || "", hora: hora || "" };
+      continue;
+    }
+    if (typeof value === "object") {
+      const item = value as { data?: string; hora?: string };
+      out[id] = { data: item.data || "", hora: item.hora || "" };
+    }
+  }
+  return out;
+}
+
+function criadoNaPlanilha(
+  id: string,
+  dataBase: string,
+  horaBase: string,
+  criados: Record<string, CriadoPlanilha>
+): { data: string; hora: string } {
+  const salvo = criados[id];
+  const data = salvo?.data || dataBase || "";
+  const hora = salvo?.hora || horaBase || "";
+  return { data, hora };
+}
+
+function isoCriado(data: string, hora: string): string {
+  if (!data) return "";
+  return hora ? `${data}T${hora}` : data;
+}
+const HORARIOS_URL = `${import.meta.env.BASE_URL}data/leads-horarios.json`;
+const PENDENTES_URL = `${import.meta.env.BASE_URL}data/leads-pendentes.json`;
+
+const PERIODOS = [
+  { nome: "Madrugada", de: 0, ate: 5 },
+  { nome: "Manhã", de: 6, ate: 11 },
+  { nome: "Tarde", de: 12, ate: 17 },
+  { nome: "Noite", de: 18, ate: 23 },
+] as const;
+
+function diaLabel(iso: string): string {
+  const [year, month, day] = iso.slice(0, 10).split("-");
+  if (!year || !month || !day) return iso;
+  const date = new Date(Number(year), Number(month) - 1, Number(day));
+  const semana = date.toLocaleDateString("pt-BR", { weekday: "short" }).replace(".", "");
+  return `${day}/${month} ${semana}`;
+}
+
+function listarDias(from: string, to: string): string[] {
+  const start = new Date(`${from}T12:00:00`);
+  const end = new Date(`${to}T12:00:00`);
+  if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime()) || end < start) return [];
+  const out: string[] = [];
+  for (
+    let cursor = new Date(start);
+    cursor <= end && out.length < 62;
+    cursor.setDate(cursor.getDate() + 1)
+  ) {
+    const year = cursor.getFullYear();
+    const month = String(cursor.getMonth() + 1).padStart(2, "0");
+    const day = String(cursor.getDate()).padStart(2, "0");
+    out.push(`${year}-${month}-${day}`);
+  }
+  return out;
+}
+
+function textoChegadaDias(ranking: { dia: string; leads: number }[]): string {
+  if (ranking.length === 0) return "Nenhum lead neste recorte.";
+  const [primeiro, ...resto] = ranking;
+  const seguintes = resto
+    .slice(0, 2)
+    .map((item) => `${item.dia} (${item.leads.toLocaleString("pt-BR")})`);
+  const extra = seguintes.length ? ` Depois: ${seguintes.join(" e ")}.` : "";
+  return `Dia de maior chegada: ${primeiro.dia} (${primeiro.leads.toLocaleString("pt-BR")} leads).${extra}`;
+}
+
+function textoChegadaHoras(picos: {
+  picoHora: { hora: string; leads: number };
+  picoPeriodo: { nome: string; de: number; ate: number; leads: number };
+  semHora: number;
+  horas: { leads: number }[];
+}): string {
+  const comHora = picos.horas.reduce((sum, item) => sum + item.leads, 0);
+  if (comHora === 0) return "Estes leads não têm horário de criação na base.";
+  const fora = picos.semHora > 0 ? ` ${picos.semHora.toLocaleString("pt-BR")} leads sem horário ficam de fora.` : "";
+  return `Período de maior chegada: ${picos.picoPeriodo.nome}, ${picos.picoPeriodo.de}h–${picos.picoPeriodo.ate}h (${picos.picoPeriodo.leads.toLocaleString("pt-BR")} leads). Horário de pico: ${picos.picoHora.hora} (${picos.picoHora.leads.toLocaleString("pt-BR")} leads).${fora}`;
+}
+
+function maiorMotivo(lista: LeadRow[]): { motivo: string; quantidade: number } {
+  const counts = new Map<string, number>();
+  for (const row of lista) {
+    const motivo = row.motivoInsucesso.trim();
+    if (!motivo || motivo === "—") continue;
+    counts.set(motivo, (counts.get(motivo) || 0) + 1);
+  }
+  let motivo = "";
+  let quantidade = 0;
+  for (const [nome, qtd] of counts) {
+    if (qtd > quantidade || (qtd === quantidade && nome.localeCompare(motivo, "pt-BR") < 0)) {
+      motivo = nome;
+      quantidade = qtd;
+    }
+  }
+  return { motivo: motivo || "—", quantidade };
+}
+
 function buildRows(
   campanhas: CampanhaRecord[],
   leads: LeadAtendimentoItem[],
   realizados: RealizadoItem[],
   agenda: { id: string; motivoInsucesso: string | null }[],
-  motivosPorId: Record<string, string> | undefined
+  motivosPorId: Record<string, string> | undefined,
+  criados: Record<string, CriadoPlanilha>
 ): LeadRow[] {
   const leadById = new Map(leads.map((lead) => [lead.id, lead]));
   const realById = new Map(realizados.map((row) => [row.id, row]));
@@ -69,9 +196,10 @@ function buildRows(
     const real = realById.get(row.id);
     const sucesso = ehSucesso(lead?.status || "", row.dataSucesso);
     const motivo = motivosPorId?.[row.id]?.trim() || motivoById.get(row.id) || "";
+    const criado = criadoNaPlanilha(row.id, lead?.data || "", lead?.hora || "", criados);
     return {
       id: row.id,
-      criadoEm: lead?.data || "",
+      criadoEm: isoCriado(criado.data, criado.hora),
       responsavel: row.sdr,
       status: lead?.status?.trim() || "—",
       visita: row.teveVisita,
@@ -83,13 +211,49 @@ function buildRows(
       veiculoInteresse: lead?.veiculoInteresse?.trim() || real?.veiculoInteresse?.trim() || "—",
       sucesso,
       motivoInsucesso: sucesso || !motivo ? "—" : motivo,
+      hora: criado.hora,
     };
   });
+}
+
+function rowsDePendentes(
+  pendentes: LeadAtendimentoItem[],
+  criados: Record<string, CriadoPlanilha>,
+  jaListados: Set<string>
+): LeadRow[] {
+  const vistos = new Set<string>();
+  const linhas: LeadRow[] = [];
+  for (const lead of pendentes) {
+    if (!lead?.id || jaListados.has(lead.id) || vistos.has(lead.id)) continue;
+    if (!statusPendente(lead.status)) continue;
+    if (!metaTokensInOrigem(lead.origem || "").length) continue;
+    vistos.add(lead.id);
+    const criado = criadoNaPlanilha(lead.id, lead.data || "", lead.hora || "", criados);
+    linhas.push({
+      id: lead.id,
+      criadoEm: isoCriado(criado.data, criado.hora),
+      responsavel: lead.sdr || "—",
+      status: "Pendente",
+      visita: false,
+      dataVisita: null,
+      origem: lead.origem || "—",
+      tipoProposta: String(lead.tipoProposta || "—"),
+      cliente: lead.cliente?.trim() || "—",
+      celular: lead.celular?.trim() || "—",
+      veiculoInteresse: lead.veiculoInteresse?.trim() || "—",
+      sucesso: false,
+      motivoInsucesso: "—",
+      hora: criado.hora,
+    });
+  }
+  return linhas;
 }
 
 export function LeadsAgencia() {
   const { dataset, rows, loading, error: loadError } = useCampanhas();
   const [draft, setDraft] = useState<Record<string, AgenciaNota>>({});
+  const [criados, setCriados] = useState<Record<string, CriadoPlanilha>>({});
+  const [pendentesArquivo, setPendentesArquivo] = useState<LeadAtendimentoItem[]>([]);
   const [notesReady, setNotesReady] = useState(false);
   const mesVigente = currentMonthRange();
   const [from, setFrom] = useState(mesVigente.from);
@@ -114,17 +278,51 @@ export function LeadsAgencia() {
     };
   }, []);
 
-  const tableRows = useMemo(
-    () =>
-      buildRows(
-        rows,
-        dataset?.leadsAtendimentos || [],
-        dataset?.realizados || [],
-        dataset?.items || [],
-        dataset?.motivosInsucessoPorId
-      ),
-    [rows, dataset]
-  );
+  useEffect(() => {
+    let cancelled = false;
+    fetch(HORARIOS_URL, { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : { byId: {} }))
+      .then((file: unknown) => {
+        if (!cancelled) setCriados(normalizarCriado(file));
+      })
+      .catch(() => {
+        if (!cancelled) setCriados({});
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(PENDENTES_URL, { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : { items: [] }))
+      .then((file: { items?: LeadAtendimentoItem[] }) => {
+        if (!cancelled) setPendentesArquivo(file?.items || []);
+      })
+      .catch(() => {
+        if (!cancelled) setPendentesArquivo([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const tableRows = useMemo(() => {
+    const base = buildRows(
+      rows,
+      dataset?.leadsAtendimentos || [],
+      dataset?.realizados || [],
+      dataset?.items || [],
+      dataset?.motivosInsucessoPorId,
+      criados
+    );
+    const ids = new Set(base.map((row) => row.id));
+    return [
+      ...base,
+      ...rowsDePendentes([...(dataset?.leadsPendentes || []), ...pendentesArquivo], criados, ids),
+    ];
+  }, [rows, dataset, criados, pendentesArquivo]);
 
   const campanhasOpcoes = useMemo(() => {
     const nomes = new Set<string>();
@@ -142,7 +340,8 @@ export function LeadsAgencia() {
   const visible = useMemo(() => {
     const campanha = campanhaFiltro.trim().toLowerCase();
     return tableRows.filter((row) => {
-      if (!row.criadoEm || row.criadoEm < desde || row.criadoEm > ate) return false;
+      const dia = diaDoLead(row.criadoEm);
+      if (!dia || dia < desde || dia > ate) return false;
       const nota = draft[row.id];
       if (agenciaFiltro && (nota?.agencia || "") !== agenciaFiltro) return false;
       if (campanha && !(nota?.campanha || "").toLowerCase().includes(campanha)) return false;
@@ -155,20 +354,62 @@ export function LeadsAgencia() {
   const resumo = useMemo(() => {
     const campanha = campanhaFiltro.trim().toLowerCase();
     const base = tableRows.filter((row) => {
-      if (!row.criadoEm || row.criadoEm < desde || row.criadoEm > ate) return false;
+      if (statusPendente(row.status)) return false;
+      const dia = diaDoLead(row.criadoEm);
+      if (!dia || dia < desde || dia > ate) return false;
       if (campanha && !(draft[row.id]?.campanha || "").toLowerCase().includes(campanha)) return false;
       return true;
     });
     return AGENCIAS.map((agencia) => {
       const lista = base.filter((row) => draft[row.id]?.agencia === agencia);
+      const top = maiorMotivo(lista);
       return {
         agencia,
         atendimentos: lista.length,
         visitas: lista.filter((row) => row.visita).length,
         sucessos: lista.filter((row) => row.sucesso).length,
+        maiorMotivo: top.motivo,
+        maiorMotivoQtd: top.quantidade,
       };
     });
   }, [tableRows, draft, desde, ate, campanhaFiltro]);
+
+  const picos = useMemo(() => {
+    const porDia = new Map<string, number>();
+    const porHora = Array.from({ length: 24 }, () => 0);
+    let semHora = 0;
+    for (const row of visible) {
+      const dia = row.criadoEm.slice(0, 10);
+      if (!dia) continue;
+      porDia.set(dia, (porDia.get(dia) || 0) + 1);
+      const hora = Number(row.hora.slice(0, 2));
+      if (!row.hora || !Number.isInteger(hora) || hora < 0 || hora > 23) {
+        semHora += 1;
+        continue;
+      }
+      porHora[hora] += 1;
+    }
+    const calendario = listarDias(desde, ate);
+    const diasBase = calendario.length > 0 ? calendario : [...porDia.keys()].sort();
+    const dias = diasBase.map((iso) => ({
+      dia: diaLabel(iso),
+      iso,
+      leads: porDia.get(iso) || 0,
+    }));
+    const rankingDias = [...dias]
+      .filter((item) => item.leads > 0)
+      .sort((a, b) => b.leads - a.leads || a.iso.localeCompare(b.iso));
+    const horas = porHora.map((leads, hora) => ({ hora: `${hora}h`, leads }));
+    const picoHora = horas.reduce(
+      (best, item) => (item.leads > best.leads ? item : best),
+      { hora: "—", leads: 0 }
+    );
+    const picoPeriodo = PERIODOS.map((periodo) => ({
+      ...periodo,
+      leads: porHora.slice(periodo.de, periodo.ate + 1).reduce((sum, total) => sum + total, 0),
+    })).sort((a, b) => b.leads - a.leads)[0];
+    return { dias, rankingDias, horas, picoHora, picoPeriodo, semHora };
+  }, [visible, desde, ate]);
 
   function edit(id: string, field: keyof AgenciaNota, value: string) {
     setDraft((current) => ({
@@ -321,8 +562,9 @@ export function LeadsAgencia() {
             Leads por agência
             <InfoTip>
               Entram os atendimentos cuja origem no LEADS GERAL é <strong>Facebook Ads</strong> ou{" "}
-              <strong>Instagram Ads</strong>. Agência, Campanha e Observação são publicadas com o token da
-              Gestão.
+              <strong>Instagram Ads</strong>. Pendente aparece nesta lista com status Pendente e não entra
+              no resumo nem nas outras abas. Descartado continua de fora. Agência, Campanha e Observação
+              são publicadas com o token da Gestão.
               O status acompanha a coluna Status da planilha mais recente enviada na Gestão.
             </InfoTip>
           </h2>
@@ -419,6 +661,13 @@ export function LeadsAgencia() {
                   <span>Sucessos</span>
                 </div>
               </div>
+              <p className="agencia-resumo__motivo">
+                <span>Maior motivo de insucesso</span>
+                <strong>{item.maiorMotivo}</strong>
+                {item.maiorMotivoQtd > 0 ? (
+                  <em>{item.maiorMotivoQtd.toLocaleString("pt-BR")} leads</em>
+                ) : null}
+              </p>
             </article>
           ))}
         </div>
@@ -434,6 +683,27 @@ export function LeadsAgencia() {
           frameClassName="table-scroll--agencia"
         />
       </div>
+
+      <SeriesChart
+        title="Chegada por dia"
+        tip="Cada barra é um dia de criação dos leads deste recorte, inclusive os pendentes. O recorte segue os filtros de data, agência e campanha."
+        subtitle={textoChegadaDias(picos.rankingDias)}
+        data={picos.dias}
+        xKey="dia"
+        kind="bar"
+        denseLabels
+        series={[{ key: "leads", name: "Leads", color: CHART_COLORS.red }]}
+      />
+      <SeriesChart
+        title="Chegada por horário"
+        tip="Hora de Criado em. Leads sem horário na planilha não entram neste gráfico."
+        subtitle={textoChegadaHoras(picos)}
+        data={picos.horas}
+        xKey="hora"
+        kind="bar"
+        denseLabels
+        series={[{ key: "leads", name: "Leads", color: CHART_COLORS.navy }]}
+      />
     </div>
   );
 }

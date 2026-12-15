@@ -102,14 +102,25 @@ export function canalFromSdr(sdr: string): CanalAtendimento {
   return isRecepcaoName(sdr) ? "Recepção" : "Pré-Venda";
 }
 
-/** Pendente / Descartado não entram em atendimento de ninguém. */
+/** Pendente / Descartado não entram na conta de atendimento. */
 export function statusForaDoAtendimento(value: string | undefined): boolean {
-  const text = (value || "")
+  return statusPendente(value) || statusDescartado(value);
+}
+
+export function statusNormalizado(value: string | undefined): string {
+  return (value || "")
     .trim()
     .toLowerCase()
     .normalize("NFD")
     .replace(/\p{M}/gu, "");
-  return text === "pendente" || text === "descartado";
+}
+
+export function statusPendente(value: string | undefined): boolean {
+  return statusNormalizado(value) === "pendente";
+}
+
+export function statusDescartado(value: string | undefined): boolean {
+  return statusNormalizado(value) === "descartado";
 }
 
 export function emptyPropostasBreakdown(): Record<TipoProposta, number> {

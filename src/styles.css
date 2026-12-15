@@ -1781,6 +1781,42 @@ th {
   color: var(--muted);
 }
 
+.agencia-resumo__motivo {
+  margin: 8px 0 0;
+  padding: 12px 12px 10px;
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.agencia-resumo__motivo span,
+.agencia-resumo__motivo em {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.agencia-resumo__motivo strong {
+  display: block;
+  margin: 4px 0;
+  font-size: 0.95rem;
+  font-weight: 750;
+  line-height: 1.3;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--brand-charcoal);
+}
+
+.chart-card__sub {
+  margin: -4px 0 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
 @media (max-width: 720px) {
   .agencia-resumo {
     grid-template-columns: 1fr;
@@ -4076,6 +4112,10 @@ html[data-theme="dark"] .agencia-resumo article.is-nex .agencia-resumo__marca {
 
 html[data-theme="dark"] .agencia-resumo__nums div {
   background: #131217;
+}
+
+html[data-theme="dark"] .agencia-resumo__motivo strong {
+  color: var(--brand-charcoal);
 }
 
 html[data-theme="dark"] .agencia-resumo__nums strong {
