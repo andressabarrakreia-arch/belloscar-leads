@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:20:06.182Z",
+  "updatedAt": "2026-12-15T00:08:53.417Z",
   "byId": {
     "10268147": {
       "agencia": "A&G",
@@ -1869,7 +1869,23 @@
       "agencia": "NEXHOR",
       "campanha": "ASX"
     },
+    "10418890": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10418907": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO"
+    },
     "10418916": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO"
+    },
+    "10419188": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX"
+    },
+    "10419221": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
@@ -1877,13 +1893,65 @@
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10420270": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10420612": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI"
+    },
+    "10420960": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10421357": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10422058": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
     },
+    "10422969": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10423179": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
     "10424164": {
       "agencia": "A&G",
       "campanha": "REFINANCIAMENTO"
+    },
+    "10426546": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10427905": {
+      "agencia": "A&G",
+      "campanha": "BENTLEY"
+    },
+    "10428922": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10429990": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10430018": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO"
+    },
+    "10430061": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES A200"
+    },
+    "10430737": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO"
     }
   }
 }
