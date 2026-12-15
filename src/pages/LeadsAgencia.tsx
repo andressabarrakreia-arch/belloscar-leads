@@ -20,7 +20,7 @@ import type { CampanhaRecord } from "../lib/campanhas/analytics";
 import { statusPendente } from "../lib/scheduling/normalize";
 import { chavesTelefone, idsDuplicadosPorTelefone } from "../lib/campanhas/dedupeTelefone";
 import { metaTokensInOrigem } from "../lib/campanhas/metaOrigem";
-import type { LeadAtendimentoItem, RealizadoItem } from "../lib/scheduling/types";
+import type { LeadAtendimentoItem, RealizadoItem, SucessoItem } from "../lib/scheduling/types";
 
 type LeadRow = {
   id: string;
@@ -225,8 +225,12 @@ function rowsDePendentes(
   pendentes: LeadAtendimentoItem[],
   criados: Record<string, CriadoPlanilha>,
   telefonesPorId: Record<string, string[]>,
-  jaListados: Set<string>
+  jaListados: Set<string>,
+  realizados: RealizadoItem[],
+  sucessoIds: Set<string>,
+  motivosPorId: Record<string, string> | undefined
 ): LeadRow[] {
+  const realById = new Map(realizados.map((row) => [row.id, row]));
   const vistos = new Set<string>();
   const linhas: LeadRow[] = [];
   for (const lead of pendentes) {
@@ -235,21 +239,29 @@ function rowsDePendentes(
     if (!metaTokensInOrigem(lead.origem || "").length) continue;
     vistos.add(lead.id);
     const criado = criadoNaPlanilha(lead.id, lead.data || "", lead.hora || "", criados);
+    const real = realById.get(lead.id);
+    const motivo = motivosPorId?.[lead.id]?.trim() || "";
+    const sucesso = sucessoIds.has(lead.id);
+    const atendenteAtual = real?.sdr?.trim() || lead.sdr?.trim() || "—";
+    let status = "Pendente";
+    if (sucesso) status = "Sucesso";
+    else if (motivo) status = "Insucesso";
+    else if (real) status = "Em atendimento";
     linhas.push({
       id: lead.id,
       criadoEm: isoCriado(criado.data, criado.hora),
-      responsavel: lead.sdr || "—",
-      status: "Pendente",
-      visita: false,
-      dataVisita: null,
+      responsavel: atendenteAtual,
+      status,
+      visita: Boolean(real?.teveVisita),
+      dataVisita: real?.dataVisita || null,
       origem: lead.origem || "—",
-      tipoProposta: String(lead.tipoProposta || "—"),
-      cliente: lead.cliente?.trim() || "—",
-      celular: lead.celular?.trim() || "—",
-      telefones: chavesTelefone(lead.celular, lead.telefone, telefonesPorId[lead.id]),
-      veiculoInteresse: lead.veiculoInteresse?.trim() || "—",
-      sucesso: false,
-      motivoInsucesso: "—",
+      tipoProposta: String(lead.tipoProposta || real?.tipoProposta || "—"),
+      cliente: lead.cliente?.trim() || real?.cliente?.trim() || "—",
+      celular: lead.celular?.trim() || real?.celular?.trim() || "—",
+      telefones: chavesTelefone(lead.celular, lead.telefone, real?.celular, telefonesPorId[lead.id]),
+      veiculoInteresse: lead.veiculoInteresse?.trim() || real?.veiculoInteresse?.trim() || "—",
+      sucesso,
+      motivoInsucesso: sucesso || !motivo ? "—" : motivo,
       hora: criado.hora,
     });
   }
@@ -348,7 +360,10 @@ export function LeadsAgencia() {
         [...(dataset?.leadsPendentes || []), ...pendentesArquivo],
         criados,
         telefonesPorId,
-        ids
+        ids,
+        dataset?.realizados || [],
+        new Set((dataset?.sucessosEventos || []).map((item: SucessoItem) => item.id)),
+        dataset?.motivosInsucessoPorId
       ),
     ];
     const remover = idsDuplicadosPorTelefone(
@@ -360,8 +375,14 @@ export function LeadsAgencia() {
         telefones: row.telefones,
       }))
     );
-    return remover.size ? linhas.filter((row) => !remover.has(row.id)) : linhas;
-  }, [rows, dataset, criados, pendentesArquivo, telefonesPorId]);
+    return linhas.filter((row) => {
+      if (!remover.has(row.id)) return true;
+      const nota = draft[row.id];
+      return Boolean(
+        nota && (nota.agencia.trim() || nota.campanha.trim() || nota.observacao.trim())
+      );
+    });
+  }, [rows, dataset, criados, pendentesArquivo, telefonesPorId, draft]);
 
   const campanhasOpcoes = useMemo(() => {
     const nomes = new Set<string>();
@@ -602,7 +623,8 @@ export function LeadsAgencia() {
             <InfoTip>
               Entram os atendimentos cuja origem no LEADS GERAL é <strong>Facebook Ads</strong> ou{" "}
               <strong>Instagram Ads</strong>. Pendente aparece nesta lista com status Pendente e não entra
-              no resumo nem nas outras abas. Descartado continua de fora. Agência, Campanha e Observação
+              no resumo nem nas outras abas. A data e a hora continuam as de criação na planilha de recebidos.
+              Se o lead já foi atendido, a lista mostra o status e o responsável atuais. Descartado continua de fora. Agência, Campanha e Observação
               são publicadas com o token da Gestão. O mesmo celular ou telefone fica com o lead que chegou
               primeiro. O mais novo só permanece se o responsável estiver preenchido e não for Andressa
               Karoline Barra Kreia, ou se o status for Sucesso ou Visita.
