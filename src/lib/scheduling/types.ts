@@ -122,6 +122,8 @@ export type SchedulingDataset = {
   updatedAt: string;
   imports: SchedulingImportMeta[];
   items: AgendamentoItem[];
+  /** LEADS GERAL (enrich); legado para Portais se realizados vazio. */
+  leadsAtendimentos?: LeadAtendimentoItem[];
   /** LEADS GERAL com status Pendente. Entram só em Leads por Agência. */
   leadsPendentes?: LeadAtendimentoItem[];
   /** LEADS REALIZADOS — atendimentos e visitas por data própria. */
