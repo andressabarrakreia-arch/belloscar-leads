@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:18:22.182Z",
+  "updatedAt": "2026-12-16T18:01:45.714Z",
   "byId": {
     "10267037": {
       "agencia": "A&G",
@@ -3123,6 +3123,296 @@
     },
     "10465766": {
       "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10466935": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10467004": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10467041": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "TRACKER PRETA"
+    },
+    "10467062": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10469297": {
+      "agencia": "NEXHOR",
+      "campanha": "MERCEDES A200",
+      "observacao": ""
+    },
+    "10469846": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10470120": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10470161": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10470204": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10470499": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: NÃO"
+    },
+    "10470512": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10471082": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10471424": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10471918": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10472158": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10472168": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10472563": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10473408": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10473620": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: NÃO"
+    },
+    "10474218": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10474309": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: NÃO"
+    },
+    "10474455": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX",
+      "observacao": ""
+    },
+    "10474721": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10475423": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10475965": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10476322": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: NÃO"
+    },
+    "10476425": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10476502": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI",
+      "observacao": "TROCOU UP PELO 208"
+    },
+    "10477132": {
+      "agencia": "A&G",
+      "campanha": "BENTLEY",
+      "observacao": ""
+    },
+    "10477520": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
+    },
+    "10478107": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10478174": {
+      "agencia": "A&G",
+      "campanha": "HRV AZUL",
+      "observacao": ""
+    },
+    "10478209": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10478406": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10479018": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10479031": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10479797": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX",
+      "observacao": ""
+    },
+    "10480365": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "DDD 51"
+    },
+    "10480396": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10480469": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": "DDD 16"
+    },
+    "10480750": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10480756": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10480971": {
+      "agencia": "A&G",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10481150": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10481198": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10481355": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10482770": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: NÃO"
+    },
+    "10482930": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10483440": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10484298": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "COMPACTOS"
+    },
+    "10485649": {
+      "agencia": "NEXHOR",
+      "campanha": "VENDA SEU CARRO",
+      "observacao": ""
+    },
+    "10485895": {
+      "agencia": "NEXHOR",
+      "campanha": "ASX",
+      "observacao": ""
+    },
+    "10486213": {
+      "agencia": "NEXHOR",
+      "campanha": "DOLPHIN MINI",
+      "observacao": ""
+    },
+    "10486811": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10486894": {
+      "agencia": "A&G",
+      "campanha": "RAV4 VERMELHA HIBRIDA",
+      "observacao": ""
+    },
+    "10487410": {
+      "agencia": "A&G",
+      "campanha": "REFINANCIAMENTO",
+      "observacao": "REST: SIM"
+    },
+    "10487656": {
+      "agencia": "A&G",
+      "campanha": "COMPRE SEU CARRO",
+      "observacao": "RENEGADE"
+    },
+    "10488034": {
+      "agencia": "NEXHOR",
       "campanha": "VENDA SEU CARRO",
       "observacao": ""
     }
